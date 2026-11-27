@@ -1,0 +1,1462 @@
+year,quarter,region,nationality,gender,labor_force,unemployed
+2019,1,Riyadh,Saudi,Male,837742,67069
+2019,1,Makkah,Saudi,Male,703959,44790
+2019,1,Eastern Province,Saudi,Male,439532,38081
+2019,1,Madinah,Saudi,Male,177427,15211
+2019,1,Asir,Saudi,Male,205691,11365
+2019,1,Qassim,Saudi,Male,118161,6864
+2019,1,Jazan,Saudi,Male,117927,9214
+2019,1,Tabuk,Saudi,Male,89082,6453
+2019,1,Hail,Saudi,Male,59427,4827
+2019,1,Najran,Saudi,Male,58931,3726
+2019,1,Al-Jouf,Saudi,Male,58690,5130
+2019,1,Al-Bahah,Saudi,Male,29920,2513
+2019,1,Northern Borders,Saudi,Male,29337,2151
+2019,1,Riyadh,Saudi,Female,373770,76954
+2019,1,Makkah,Saudi,Female,320032,59374
+2019,1,Eastern Province,Saudi,Female,199401,41746
+2019,1,Madinah,Saudi,Female,79750,17059
+2019,1,Asir,Saudi,Female,93046,16620
+2019,1,Qassim,Saudi,Female,53086,9834
+2019,1,Jazan,Saudi,Female,53385,10526
+2019,1,Tabuk,Saudi,Female,39661,7726
+2019,1,Hail,Saudi,Female,26356,5244
+2019,1,Najran,Saudi,Female,26922,5039
+2019,1,Al-Jouf,Saudi,Female,26782,5504
+2019,1,Al-Bahah,Saudi,Female,13218,2773
+2019,1,Northern Borders,Saudi,Female,13340,2707
+2019,1,Riyadh,Non-Saudi,Male,2533721,39742
+2019,1,Makkah,Non-Saudi,Male,2144705,34482
+2019,1,Eastern Province,Non-Saudi,Male,1344090,18782
+2019,1,Madinah,Non-Saudi,Male,532562,8254
+2019,1,Asir,Non-Saudi,Male,631569,7418
+2019,1,Qassim,Non-Saudi,Male,361591,4192
+2019,1,Jazan,Non-Saudi,Male,359680,6540
+2019,1,Tabuk,Non-Saudi,Male,268500,4460
+2019,1,Hail,Non-Saudi,Male,178367,2652
+2019,1,Najran,Non-Saudi,Male,178870,1854
+2019,1,Al-Jouf,Non-Saudi,Male,180430,3014
+2019,1,Al-Bahah,Non-Saudi,Male,89789,1734
+2019,1,Northern Borders,Non-Saudi,Male,90179,1637
+2019,1,Riyadh,Non-Saudi,Female,256838,11419
+2019,1,Makkah,Non-Saudi,Female,220188,8244
+2019,1,Eastern Province,Non-Saudi,Female,135734,5814
+2019,1,Madinah,Non-Saudi,Female,54542,2643
+2019,1,Asir,Non-Saudi,Female,63691,2496
+2019,1,Qassim,Non-Saudi,Female,37204,1518
+2019,1,Jazan,Non-Saudi,Female,36998,1573
+2019,1,Tabuk,Non-Saudi,Female,27489,1138
+2019,1,Hail,Non-Saudi,Female,18301,869
+2019,1,Najran,Non-Saudi,Female,18046,799
+2019,1,Al-Jouf,Non-Saudi,Female,18407,834
+2019,1,Al-Bahah,Non-Saudi,Female,9049,426
+2019,1,Northern Borders,Non-Saudi,Female,9133,419
+2019,2,Riyadh,Saudi,Male,822831,68264
+2019,2,Makkah,Saudi,Male,703442,41468
+2019,2,Eastern Province,Saudi,Male,441496,37159
+2019,2,Madinah,Saudi,Male,178679,15776
+2019,2,Asir,Saudi,Male,206397,11450
+2019,2,Qassim,Saudi,Male,116125,6614
+2019,2,Jazan,Saudi,Male,116433,8717
+2019,2,Tabuk,Saudi,Male,86928,6312
+2019,2,Hail,Saudi,Male,58630,4097
+2019,2,Najran,Saudi,Male,58164,3793
+2019,2,Al-Jouf,Saudi,Male,59253,5395
+2019,2,Al-Bahah,Saudi,Male,30237,2572
+2019,2,Northern Borders,Saudi,Male,29090,2004
+2019,2,Riyadh,Saudi,Female,369762,73478
+2019,2,Makkah,Saudi,Female,314780,57663
+2019,2,Eastern Province,Saudi,Female,197280,41370
+2019,2,Madinah,Saudi,Female,79147,16487
+2019,2,Asir,Saudi,Female,91239,15425
+2019,2,Qassim,Saudi,Female,52426,9526
+2019,2,Jazan,Saudi,Female,53614,10692
+2019,2,Tabuk,Saudi,Female,39900,7669
+2019,2,Hail,Saudi,Female,26029,5060
+2019,2,Najran,Saudi,Female,26150,5064
+2019,2,Al-Jouf,Saudi,Female,26125,5501
+2019,2,Al-Bahah,Saudi,Female,13052,2736
+2019,2,Northern Borders,Saudi,Female,13221,2615
+2019,2,Riyadh,Non-Saudi,Male,2495305,36599
+2019,2,Makkah,Non-Saudi,Male,2149249,25875
+2019,2,Eastern Province,Non-Saudi,Male,1320925,18318
+2019,2,Madinah,Non-Saudi,Male,535849,12268
+2019,2,Asir,Non-Saudi,Male,625079,6789
+2019,2,Qassim,Non-Saudi,Male,357637,5970
+2019,2,Jazan,Non-Saudi,Male,357400,5352
+2019,2,Tabuk,Non-Saudi,Male,270422,4442
+2019,2,Hail,Non-Saudi,Male,181047,2971
+2019,2,Najran,Non-Saudi,Male,176125,1717
+2019,2,Al-Jouf,Non-Saudi,Male,181252,4202
+2019,2,Al-Bahah,Non-Saudi,Male,88994,1479
+2019,2,Northern Borders,Non-Saudi,Male,90457,1152
+2019,2,Riyadh,Non-Saudi,Female,253021,11983
+2019,2,Makkah,Non-Saudi,Female,217970,9196
+2019,2,Eastern Province,Non-Saudi,Female,136547,6488
+2019,2,Madinah,Non-Saudi,Female,55478,2620
+2019,2,Asir,Non-Saudi,Female,64237,2176
+2019,2,Qassim,Non-Saudi,Female,36454,1423
+2019,2,Jazan,Non-Saudi,Female,36028,1527
+2019,2,Tabuk,Non-Saudi,Female,27263,1273
+2019,2,Hail,Non-Saudi,Female,17994,805
+2019,2,Najran,Non-Saudi,Female,18148,756
+2019,2,Al-Jouf,Non-Saudi,Female,18419,892
+2019,2,Al-Bahah,Non-Saudi,Female,9240,426
+2019,2,Northern Borders,Non-Saudi,Female,9055,400
+2019,3,Riyadh,Saudi,Male,818838,64022
+2019,3,Makkah,Saudi,Male,692571,42795
+2019,3,Eastern Province,Saudi,Male,438601,39719
+2019,3,Madinah,Saudi,Male,178326,14752
+2019,3,Asir,Saudi,Male,203627,9407
+2019,3,Qassim,Saudi,Male,116005,6881
+2019,3,Jazan,Saudi,Male,118101,8662
+2019,3,Tabuk,Saudi,Male,86948,5544
+2019,3,Hail,Saudi,Male,58252,4113
+2019,3,Najran,Saudi,Male,58038,3548
+2019,3,Al-Jouf,Saudi,Male,58292,4621
+2019,3,Al-Bahah,Saudi,Male,28745,2579
+2019,3,Northern Borders,Saudi,Male,28798,2059
+2019,3,Riyadh,Saudi,Female,372904,77330
+2019,3,Makkah,Saudi,Female,310189,56273
+2019,3,Eastern Province,Saudi,Female,196837,41177
+2019,3,Madinah,Saudi,Female,77692,15970
+2019,3,Asir,Saudi,Female,92256,15950
+2019,3,Qassim,Saudi,Female,52114,9327
+2019,3,Jazan,Saudi,Female,51592,10103
+2019,3,Tabuk,Saudi,Female,39129,7509
+2019,3,Hail,Saudi,Female,26010,5104
+2019,3,Najran,Saudi,Female,26420,4894
+2019,3,Al-Jouf,Saudi,Female,26248,5400
+2019,3,Al-Bahah,Saudi,Female,13078,2644
+2019,3,Northern Borders,Saudi,Female,13119,2565
+2019,3,Riyadh,Non-Saudi,Male,2530624,53779
+2019,3,Makkah,Non-Saudi,Male,2132832,23493
+2019,3,Eastern Province,Non-Saudi,Male,1313125,27805
+2019,3,Madinah,Non-Saudi,Male,532554,10384
+2019,3,Asir,Non-Saudi,Male,608874,8463
+2019,3,Qassim,Non-Saudi,Male,355715,3324
+2019,3,Jazan,Non-Saudi,Male,352436,5955
+2019,3,Tabuk,Non-Saudi,Male,265719,3764
+2019,3,Hail,Non-Saudi,Male,176870,2654
+2019,3,Najran,Non-Saudi,Male,177323,3221
+2019,3,Al-Jouf,Non-Saudi,Male,172509,2967
+2019,3,Al-Bahah,Non-Saudi,Male,88683,1645
+2019,3,Northern Borders,Non-Saudi,Male,88197,943
+2019,3,Riyadh,Non-Saudi,Female,254339,12797
+2019,3,Makkah,Non-Saudi,Female,213959,9520
+2019,3,Eastern Province,Non-Saudi,Female,135361,6229
+2019,3,Madinah,Non-Saudi,Female,53751,2454
+2019,3,Asir,Non-Saudi,Female,64201,2662
+2019,3,Qassim,Non-Saudi,Female,36843,1651
+2019,3,Jazan,Non-Saudi,Female,36374,1816
+2019,3,Tabuk,Non-Saudi,Female,27281,1258
+2019,3,Hail,Non-Saudi,Female,18054,804
+2019,3,Najran,Non-Saudi,Female,17981,815
+2019,3,Al-Jouf,Non-Saudi,Female,17894,874
+2019,3,Al-Bahah,Non-Saudi,Female,9037,450
+2019,3,Northern Borders,Non-Saudi,Female,9122,456
+2019,4,Riyadh,Saudi,Male,833621,60388
+2019,4,Makkah,Saudi,Male,708873,40763
+2019,4,Eastern Province,Saudi,Male,441045,38388
+2019,4,Madinah,Saudi,Male,178468,14758
+2019,4,Asir,Saudi,Male,204796,10278
+2019,4,Qassim,Saudi,Male,116786,6524
+2019,4,Jazan,Saudi,Male,118594,9310
+2019,4,Tabuk,Saudi,Male,89208,5605
+2019,4,Hail,Saudi,Male,59292,4359
+2019,4,Najran,Saudi,Male,59357,4043
+2019,4,Al-Jouf,Saudi,Male,57893,4763
+2019,4,Al-Bahah,Saudi,Male,29731,2322
+2019,4,Northern Borders,Saudi,Male,29992,2261
+2019,4,Riyadh,Saudi,Female,374122,72746
+2019,4,Makkah,Saudi,Female,320571,58737
+2019,4,Eastern Province,Saudi,Female,199203,40281
+2019,4,Madinah,Saudi,Female,79711,16038
+2019,4,Asir,Saudi,Female,92608,15616
+2019,4,Qassim,Saudi,Female,53200,9569
+2019,4,Jazan,Saudi,Female,52436,10155
+2019,4,Tabuk,Saudi,Female,40337,7522
+2019,4,Hail,Saudi,Female,26281,5070
+2019,4,Najran,Saudi,Female,26722,4871
+2019,4,Al-Jouf,Saudi,Female,26851,5521
+2019,4,Al-Bahah,Saudi,Female,13361,2719
+2019,4,Northern Borders,Saudi,Female,13558,2612
+2019,4,Riyadh,Non-Saudi,Male,2460942,52280
+2019,4,Makkah,Non-Saudi,Male,2142653,28985
+2019,4,Eastern Province,Non-Saudi,Male,1362933,17301
+2019,4,Madinah,Non-Saudi,Male,531391,6990
+2019,4,Asir,Non-Saudi,Male,622828,7683
+2019,4,Qassim,Non-Saudi,Male,360631,4834
+2019,4,Jazan,Non-Saudi,Male,353682,3210
+2019,4,Tabuk,Non-Saudi,Male,269209,3641
+2019,4,Hail,Non-Saudi,Male,180199,3201
+2019,4,Najran,Non-Saudi,Male,179623,2862
+2019,4,Al-Jouf,Non-Saudi,Male,179787,3488
+2019,4,Al-Bahah,Non-Saudi,Male,89056,1516
+2019,4,Northern Borders,Non-Saudi,Male,89864,1646
+2019,4,Riyadh,Non-Saudi,Female,255822,11869
+2019,4,Makkah,Non-Saudi,Female,219557,9057
+2019,4,Eastern Province,Non-Saudi,Female,138730,5538
+2019,4,Madinah,Non-Saudi,Female,54322,2277
+2019,4,Asir,Non-Saudi,Female,62710,2344
+2019,4,Qassim,Non-Saudi,Female,36965,1483
+2019,4,Jazan,Non-Saudi,Female,36763,1753
+2019,4,Tabuk,Non-Saudi,Female,27883,1203
+2019,4,Hail,Non-Saudi,Female,18594,824
+2019,4,Najran,Non-Saudi,Female,18192,733
+2019,4,Al-Jouf,Non-Saudi,Female,18074,787
+2019,4,Al-Bahah,Non-Saudi,Female,9140,442
+2019,4,Northern Borders,Non-Saudi,Female,9330,374
+2020,1,Riyadh,Saudi,Male,841638,61890
+2020,1,Makkah,Saudi,Male,721992,43411
+2020,1,Eastern Province,Saudi,Male,440890,37383
+2020,1,Madinah,Saudi,Male,178558,14764
+2020,1,Asir,Saudi,Male,207344,9875
+2020,1,Qassim,Saudi,Male,120276,6832
+2020,1,Jazan,Saudi,Male,120157,9086
+2020,1,Tabuk,Saudi,Male,91009,6205
+2020,1,Hail,Saudi,Male,58997,4484
+2020,1,Najran,Saudi,Male,59683,3945
+2020,1,Al-Jouf,Saudi,Male,60111,4999
+2020,1,Al-Bahah,Saudi,Male,30045,2650
+2020,1,Northern Borders,Saudi,Male,30563,2262
+2020,1,Riyadh,Saudi,Female,376412,74110
+2020,1,Makkah,Saudi,Female,319399,57019
+2020,1,Eastern Province,Saudi,Female,201275,40244
+2020,1,Madinah,Saudi,Female,79860,15694
+2020,1,Asir,Saudi,Female,92005,15018
+2020,1,Qassim,Saudi,Female,53441,9272
+2020,1,Jazan,Saudi,Female,54727,10664
+2020,1,Tabuk,Saudi,Female,39878,7467
+2020,1,Hail,Saudi,Female,26734,5051
+2020,1,Najran,Saudi,Female,26893,4884
+2020,1,Al-Jouf,Saudi,Female,26752,5451
+2020,1,Al-Bahah,Saudi,Female,13269,2645
+2020,1,Northern Borders,Saudi,Female,13770,2636
+2020,1,Riyadh,Non-Saudi,Male,2580403,42850
+2020,1,Makkah,Non-Saudi,Male,2193187,28366
+2020,1,Eastern Province,Non-Saudi,Male,1360504,20493
+2020,1,Madinah,Non-Saudi,Male,547476,8378
+2020,1,Asir,Non-Saudi,Male,640219,9074
+2020,1,Qassim,Non-Saudi,Male,364752,4237
+2020,1,Jazan,Non-Saudi,Male,365070,5469
+2020,1,Tabuk,Non-Saudi,Male,275115,2571
+2020,1,Hail,Non-Saudi,Male,181100,1736
+2020,1,Najran,Non-Saudi,Male,178994,3158
+2020,1,Al-Jouf,Non-Saudi,Male,183337,2851
+2020,1,Al-Bahah,Non-Saudi,Male,89490,767
+2020,1,Northern Borders,Non-Saudi,Male,90361,2080
+2020,1,Riyadh,Non-Saudi,Female,261307,11198
+2020,1,Makkah,Non-Saudi,Female,224045,8205
+2020,1,Eastern Province,Non-Saudi,Female,138966,6378
+2020,1,Madinah,Non-Saudi,Female,55704,2698
+2020,1,Asir,Non-Saudi,Female,65268,2684
+2020,1,Qassim,Non-Saudi,Female,36912,1601
+2020,1,Jazan,Non-Saudi,Female,37773,1556
+2020,1,Tabuk,Non-Saudi,Female,27629,1300
+2020,1,Hail,Non-Saudi,Female,18548,890
+2020,1,Najran,Non-Saudi,Female,18502,853
+2020,1,Al-Jouf,Non-Saudi,Female,18608,869
+2020,1,Al-Bahah,Non-Saudi,Female,9437,421
+2020,1,Northern Borders,Non-Saudi,Female,9205,392
+2020,2,Riyadh,Saudi,Male,836289,59761
+2020,2,Makkah,Saudi,Male,718140,41942
+2020,2,Eastern Province,Saudi,Male,451114,33528
+2020,2,Madinah,Saudi,Male,176995,13934
+2020,2,Asir,Saudi,Male,206411,10286
+2020,2,Qassim,Saudi,Male,118719,6662
+2020,2,Jazan,Saudi,Male,118743,8863
+2020,2,Tabuk,Saudi,Male,88299,6254
+2020,2,Hail,Saudi,Male,59860,4397
+2020,2,Najran,Saudi,Male,59797,3776
+2020,2,Al-Jouf,Saudi,Male,60676,5023
+2020,2,Al-Bahah,Saudi,Male,29642,2359
+2020,2,Northern Borders,Saudi,Male,29426,2047
+2020,2,Riyadh,Saudi,Female,369883,70627
+2020,2,Makkah,Saudi,Female,320955,56223
+2020,2,Eastern Province,Saudi,Female,198398,39522
+2020,2,Madinah,Saudi,Female,80563,15976
+2020,2,Asir,Saudi,Female,92691,15362
+2020,2,Qassim,Saudi,Female,53415,8949
+2020,2,Jazan,Saudi,Female,53278,10113
+2020,2,Tabuk,Saudi,Female,39626,7302
+2020,2,Hail,Saudi,Female,26269,5025
+2020,2,Najran,Saudi,Female,26990,4764
+2020,2,Al-Jouf,Saudi,Female,26754,5105
+2020,2,Al-Bahah,Saudi,Female,13174,2581
+2020,2,Northern Borders,Saudi,Female,13186,2511
+2020,2,Riyadh,Non-Saudi,Male,2576735,32728
+2020,2,Makkah,Non-Saudi,Male,2147247,29440
+2020,2,Eastern Province,Non-Saudi,Male,1375167,18749
+2020,2,Madinah,Non-Saudi,Male,542693,12602
+2020,2,Asir,Non-Saudi,Male,621138,4332
+2020,2,Qassim,Non-Saudi,Male,359368,3886
+2020,2,Jazan,Non-Saudi,Male,363830,6015
+2020,2,Tabuk,Non-Saudi,Male,265868,4330
+2020,2,Hail,Non-Saudi,Male,179406,3459
+2020,2,Najran,Non-Saudi,Male,179316,2070
+2020,2,Al-Jouf,Non-Saudi,Male,181425,3610
+2020,2,Al-Bahah,Non-Saudi,Male,90629,1116
+2020,2,Northern Borders,Non-Saudi,Male,90710,1139
+2020,2,Riyadh,Non-Saudi,Female,258977,10349
+2020,2,Makkah,Non-Saudi,Female,222448,8583
+2020,2,Eastern Province,Non-Saudi,Female,136637,6482
+2020,2,Madinah,Non-Saudi,Female,55499,2437
+2020,2,Asir,Non-Saudi,Female,65530,2457
+2020,2,Qassim,Non-Saudi,Female,36922,1521
+2020,2,Jazan,Non-Saudi,Female,36681,1659
+2020,2,Tabuk,Non-Saudi,Female,27535,1143
+2020,2,Hail,Non-Saudi,Female,18706,755
+2020,2,Najran,Non-Saudi,Female,18010,834
+2020,2,Al-Jouf,Non-Saudi,Female,18925,840
+2020,2,Al-Bahah,Non-Saudi,Female,9049,402
+2020,2,Northern Borders,Non-Saudi,Female,9201,396
+2020,3,Riyadh,Saudi,Male,817456,63267
+2020,3,Makkah,Saudi,Male,712282,39202
+2020,3,Eastern Province,Saudi,Male,445950,38871
+2020,3,Madinah,Saudi,Male,177446,14599
+2020,3,Asir,Saudi,Male,206371,10408
+2020,3,Qassim,Saudi,Male,116050,6599
+2020,3,Jazan,Saudi,Male,117633,9302
+2020,3,Tabuk,Saudi,Male,88416,6473
+2020,3,Hail,Saudi,Male,58395,4296
+2020,3,Najran,Saudi,Male,59236,3504
+2020,3,Al-Jouf,Saudi,Male,59152,5098
+2020,3,Al-Bahah,Saudi,Male,29428,2244
+2020,3,Northern Borders,Saudi,Male,29518,2069
+2020,3,Riyadh,Saudi,Female,369303,69581
+2020,3,Makkah,Saudi,Female,312215,52350
+2020,3,Eastern Province,Saudi,Female,199478,38387
+2020,3,Madinah,Saudi,Female,77372,15369
+2020,3,Asir,Saudi,Female,92895,14812
+2020,3,Qassim,Saudi,Female,52242,8979
+2020,3,Jazan,Saudi,Female,53124,10289
+2020,3,Tabuk,Saudi,Female,39871,7271
+2020,3,Hail,Saudi,Female,26425,4948
+2020,3,Najran,Saudi,Female,26635,4755
+2020,3,Al-Jouf,Saudi,Female,26331,5115
+2020,3,Al-Bahah,Saudi,Female,13171,2591
+2020,3,Northern Borders,Saudi,Female,13433,2477
+2020,3,Riyadh,Non-Saudi,Male,2497829,42647
+2020,3,Makkah,Non-Saudi,Male,2144846,33803
+2020,3,Eastern Province,Non-Saudi,Male,1313571,19337
+2020,3,Madinah,Non-Saudi,Male,533327,5705
+2020,3,Asir,Non-Saudi,Male,621078,4951
+2020,3,Qassim,Non-Saudi,Male,357634,5584
+2020,3,Jazan,Non-Saudi,Male,357477,4509
+2020,3,Tabuk,Non-Saudi,Male,268613,4778
+2020,3,Hail,Non-Saudi,Male,177429,2241
+2020,3,Najran,Non-Saudi,Male,180178,2286
+2020,3,Al-Jouf,Non-Saudi,Male,180338,3150
+2020,3,Al-Bahah,Non-Saudi,Male,90217,1278
+2020,3,Northern Borders,Non-Saudi,Male,89578,1337
+2020,3,Riyadh,Non-Saudi,Female,253430,9945
+2020,3,Makkah,Non-Saudi,Female,221408,8779
+2020,3,Eastern Province,Non-Saudi,Female,136032,6082
+2020,3,Madinah,Non-Saudi,Female,55595,2147
+2020,3,Asir,Non-Saudi,Female,63177,2259
+2020,3,Qassim,Non-Saudi,Female,37185,1522
+2020,3,Jazan,Non-Saudi,Female,36931,1480
+2020,3,Tabuk,Non-Saudi,Female,27180,1190
+2020,3,Hail,Non-Saudi,Female,18336,822
+2020,3,Najran,Non-Saudi,Female,18291,768
+2020,3,Al-Jouf,Non-Saudi,Female,18354,874
+2020,3,Al-Bahah,Non-Saudi,Female,9236,371
+2020,3,Northern Borders,Non-Saudi,Female,8957,415
+2020,4,Riyadh,Saudi,Male,847451,61097
+2020,4,Makkah,Saudi,Male,704509,41790
+2020,4,Eastern Province,Saudi,Male,452839,38898
+2020,4,Madinah,Saudi,Male,180392,14733
+2020,4,Asir,Saudi,Male,207506,9986
+2020,4,Qassim,Saudi,Male,119285,6302
+2020,4,Jazan,Saudi,Male,122095,9571
+2020,4,Tabuk,Saudi,Male,90752,5894
+2020,4,Hail,Saudi,Male,60333,4417
+2020,4,Najran,Saudi,Male,60086,3906
+2020,4,Al-Jouf,Saudi,Male,60202,5073
+2020,4,Al-Bahah,Saudi,Male,30101,2464
+2020,4,Northern Borders,Saudi,Male,29377,2131
+2020,4,Riyadh,Saudi,Female,373345,68067
+2020,4,Makkah,Saudi,Female,327212,57330
+2020,4,Eastern Province,Saudi,Female,203858,39196
+2020,4,Madinah,Saudi,Female,81536,15804
+2020,4,Asir,Saudi,Female,94049,14654
+2020,4,Qassim,Saudi,Female,53846,8995
+2020,4,Jazan,Saudi,Female,52935,9734
+2020,4,Tabuk,Saudi,Female,40193,7399
+2020,4,Hail,Saudi,Female,27056,4933
+2020,4,Najran,Saudi,Female,26883,4635
+2020,4,Al-Jouf,Saudi,Female,26762,5080
+2020,4,Al-Bahah,Saudi,Female,13388,2538
+2020,4,Northern Borders,Saudi,Female,13241,2447
+2020,4,Riyadh,Non-Saudi,Male,2551334,27226
+2020,4,Makkah,Non-Saudi,Male,2175662,34356
+2020,4,Eastern Province,Non-Saudi,Male,1375880,27763
+2020,4,Madinah,Non-Saudi,Male,544796,8184
+2020,4,Asir,Non-Saudi,Male,628462,7322
+2020,4,Qassim,Non-Saudi,Male,364433,5844
+2020,4,Jazan,Non-Saudi,Male,367049,5583
+2020,4,Tabuk,Non-Saudi,Male,268904,3653
+2020,4,Hail,Non-Saudi,Male,181922,2666
+2020,4,Najran,Non-Saudi,Male,180479,2529
+2020,4,Al-Jouf,Non-Saudi,Male,180613,2804
+2020,4,Al-Bahah,Non-Saudi,Male,91047,1453
+2020,4,Northern Borders,Non-Saudi,Male,90986,1481
+2020,4,Riyadh,Non-Saudi,Female,256953,10840
+2020,4,Makkah,Non-Saudi,Female,225987,8343
+2020,4,Eastern Province,Non-Saudi,Female,136293,5331
+2020,4,Madinah,Non-Saudi,Female,55712,2521
+2020,4,Asir,Non-Saudi,Female,64902,2717
+2020,4,Qassim,Non-Saudi,Female,36138,1480
+2020,4,Jazan,Non-Saudi,Female,37710,1502
+2020,4,Tabuk,Non-Saudi,Female,27742,1106
+2020,4,Hail,Non-Saudi,Female,18399,771
+2020,4,Najran,Non-Saudi,Female,18830,873
+2020,4,Al-Jouf,Non-Saudi,Female,18503,939
+2020,4,Al-Bahah,Non-Saudi,Female,9286,465
+2020,4,Northern Borders,Non-Saudi,Female,9274,403
+2021,1,Riyadh,Saudi,Male,851506,71691
+2021,1,Makkah,Saudi,Male,733395,41362
+2021,1,Eastern Province,Saudi,Male,458907,36217
+2021,1,Madinah,Saudi,Male,180911,15380
+2021,1,Asir,Saudi,Male,212167,10274
+2021,1,Qassim,Saudi,Male,121218,6835
+2021,1,Jazan,Saudi,Male,121716,8121
+2021,1,Tabuk,Saudi,Male,91506,5880
+2021,1,Hail,Saudi,Male,59726,4218
+2021,1,Najran,Saudi,Male,60651,3559
+2021,1,Al-Jouf,Saudi,Male,61104,4737
+2021,1,Al-Bahah,Saudi,Male,30177,2371
+2021,1,Northern Borders,Saudi,Male,30286,2200
+2021,1,Riyadh,Saudi,Female,376486,69962
+2021,1,Makkah,Saudi,Female,326194,52793
+2021,1,Eastern Province,Saudi,Female,199752,37747
+2021,1,Madinah,Saudi,Female,81317,15530
+2021,1,Asir,Saudi,Female,95053,14948
+2021,1,Qassim,Saudi,Female,54846,8832
+2021,1,Jazan,Saudi,Female,53695,9571
+2021,1,Tabuk,Saudi,Female,40866,7353
+2021,1,Hail,Saudi,Female,27049,4660
+2021,1,Najran,Saudi,Female,26703,4466
+2021,1,Al-Jouf,Saudi,Female,27014,5114
+2021,1,Al-Bahah,Saudi,Female,13588,2560
+2021,1,Northern Borders,Saudi,Female,13725,2454
+2021,1,Riyadh,Non-Saudi,Male,2552270,44328
+2021,1,Makkah,Non-Saudi,Male,2172802,30144
+2021,1,Eastern Province,Non-Saudi,Male,1380595,22861
+2021,1,Madinah,Non-Saudi,Male,560434,8738
+2021,1,Asir,Non-Saudi,Male,656878,6464
+2021,1,Qassim,Non-Saudi,Male,363085,4460
+2021,1,Jazan,Non-Saudi,Male,363823,4821
+2021,1,Tabuk,Non-Saudi,Male,276931,4461
+2021,1,Hail,Non-Saudi,Male,182747,3312
+2021,1,Najran,Non-Saudi,Male,186019,3248
+2021,1,Al-Jouf,Non-Saudi,Male,184864,3956
+2021,1,Al-Bahah,Non-Saudi,Male,90216,1454
+2021,1,Northern Borders,Non-Saudi,Male,91148,1432
+2021,1,Riyadh,Non-Saudi,Female,261793,11213
+2021,1,Makkah,Non-Saudi,Female,229932,9104
+2021,1,Eastern Province,Non-Saudi,Female,141636,6190
+2021,1,Madinah,Non-Saudi,Female,56464,2534
+2021,1,Asir,Non-Saudi,Female,66120,2738
+2021,1,Qassim,Non-Saudi,Female,38234,1545
+2021,1,Jazan,Non-Saudi,Female,37836,1493
+2021,1,Tabuk,Non-Saudi,Female,28186,1259
+2021,1,Hail,Non-Saudi,Female,18970,819
+2021,1,Najran,Non-Saudi,Female,18974,797
+2021,1,Al-Jouf,Non-Saudi,Female,19033,867
+2021,1,Al-Bahah,Non-Saudi,Female,9370,426
+2021,1,Northern Borders,Non-Saudi,Female,9128,401
+2021,2,Riyadh,Saudi,Male,811775,56001
+2021,2,Makkah,Saudi,Male,725417,43128
+2021,2,Eastern Province,Saudi,Male,446100,34514
+2021,2,Madinah,Saudi,Male,183013,14702
+2021,2,Asir,Saudi,Male,215353,10139
+2021,2,Qassim,Saudi,Male,120850,7218
+2021,2,Jazan,Saudi,Male,120517,8319
+2021,2,Tabuk,Saudi,Male,90170,6005
+2021,2,Hail,Saudi,Male,59358,4127
+2021,2,Najran,Saudi,Male,59733,3765
+2021,2,Al-Jouf,Saudi,Male,60200,4828
+2021,2,Al-Bahah,Saudi,Male,30058,2420
+2021,2,Northern Borders,Saudi,Male,30275,2068
+2021,2,Riyadh,Saudi,Female,373745,68945
+2021,2,Makkah,Saudi,Female,322390,51831
+2021,2,Eastern Province,Saudi,Female,203226,38185
+2021,2,Madinah,Saudi,Female,79692,15100
+2021,2,Asir,Saudi,Female,95114,14763
+2021,2,Qassim,Saudi,Female,54295,8560
+2021,2,Jazan,Saudi,Female,54133,9643
+2021,2,Tabuk,Saudi,Female,40270,7100
+2021,2,Hail,Saudi,Female,27376,5001
+2021,2,Najran,Saudi,Female,27332,4563
+2021,2,Al-Jouf,Saudi,Female,27072,5153
+2021,2,Al-Bahah,Saudi,Female,13505,2528
+2021,2,Northern Borders,Saudi,Female,13600,2422
+2021,2,Riyadh,Non-Saudi,Male,2537948,37023
+2021,2,Makkah,Non-Saudi,Male,2205257,27815
+2021,2,Eastern Province,Non-Saudi,Male,1374263,25989
+2021,2,Madinah,Non-Saudi,Male,545788,10712
+2021,2,Asir,Non-Saudi,Male,641570,4307
+2021,2,Qassim,Non-Saudi,Male,370495,3880
+2021,2,Jazan,Non-Saudi,Male,359183,4408
+2021,2,Tabuk,Non-Saudi,Male,271124,3931
+2021,2,Hail,Non-Saudi,Male,182114,2559
+2021,2,Najran,Non-Saudi,Male,183745,2586
+2021,2,Al-Jouf,Non-Saudi,Male,183191,3378
+2021,2,Al-Bahah,Non-Saudi,Male,91869,978
+2021,2,Northern Borders,Non-Saudi,Male,90974,793
+2021,2,Riyadh,Non-Saudi,Female,261564,11252
+2021,2,Makkah,Non-Saudi,Female,226460,9821
+2021,2,Eastern Province,Non-Saudi,Female,140357,5979
+2021,2,Madinah,Non-Saudi,Female,56301,2419
+2021,2,Asir,Non-Saudi,Female,65367,2652
+2021,2,Qassim,Non-Saudi,Female,37144,1545
+2021,2,Jazan,Non-Saudi,Female,37606,1495
+2021,2,Tabuk,Non-Saudi,Female,28287,1234
+2021,2,Hail,Non-Saudi,Female,18695,747
+2021,2,Najran,Non-Saudi,Female,18516,715
+2021,2,Al-Jouf,Non-Saudi,Female,18778,780
+2021,2,Al-Bahah,Non-Saudi,Female,9379,379
+2021,2,Northern Borders,Non-Saudi,Female,9319,399
+2021,3,Riyadh,Saudi,Male,857035,59585
+2021,3,Makkah,Saudi,Male,727624,42180
+2021,3,Eastern Province,Saudi,Male,450010,35713
+2021,3,Madinah,Saudi,Male,180064,14554
+2021,3,Asir,Saudi,Male,212186,9595
+2021,3,Qassim,Saudi,Male,120865,6338
+2021,3,Jazan,Saudi,Male,119439,8160
+2021,3,Tabuk,Saudi,Male,90041,6352
+2021,3,Hail,Saudi,Male,59709,4132
+2021,3,Najran,Saudi,Male,59090,3491
+2021,3,Al-Jouf,Saudi,Male,58804,4576
+2021,3,Al-Bahah,Saudi,Male,29946,2494
+2021,3,Northern Borders,Saudi,Male,30717,2120
+2021,3,Riyadh,Saudi,Female,380401,68239
+2021,3,Makkah,Saudi,Female,320958,52579
+2021,3,Eastern Province,Saudi,Female,201027,37057
+2021,3,Madinah,Saudi,Female,80033,14573
+2021,3,Asir,Saudi,Female,92307,14173
+2021,3,Qassim,Saudi,Female,53426,8419
+2021,3,Jazan,Saudi,Female,53579,9586
+2021,3,Tabuk,Saudi,Female,40253,6812
+2021,3,Hail,Saudi,Female,27116,4868
+2021,3,Najran,Saudi,Female,26920,4514
+2021,3,Al-Jouf,Saudi,Female,27120,5124
+2021,3,Al-Bahah,Saudi,Female,13476,2508
+2021,3,Northern Borders,Saudi,Female,13463,2322
+2021,3,Riyadh,Non-Saudi,Male,2556375,29817
+2021,3,Makkah,Non-Saudi,Male,2158641,35434
+2021,3,Eastern Province,Non-Saudi,Male,1371384,29160
+2021,3,Madinah,Non-Saudi,Male,542505,7487
+2021,3,Asir,Non-Saudi,Male,633121,6726
+2021,3,Qassim,Non-Saudi,Male,362942,5544
+2021,3,Jazan,Non-Saudi,Male,361345,5913
+2021,3,Tabuk,Non-Saudi,Male,269302,4199
+2021,3,Hail,Non-Saudi,Male,181333,2305
+2021,3,Najran,Non-Saudi,Male,180900,2243
+2021,3,Al-Jouf,Non-Saudi,Male,180838,4055
+2021,3,Al-Bahah,Non-Saudi,Male,90575,1461
+2021,3,Northern Borders,Non-Saudi,Male,88762,1107
+2021,3,Riyadh,Non-Saudi,Female,258945,10532
+2021,3,Makkah,Non-Saudi,Female,225613,8801
+2021,3,Eastern Province,Non-Saudi,Female,140879,6197
+2021,3,Madinah,Non-Saudi,Female,55655,2448
+2021,3,Asir,Non-Saudi,Female,64910,2757
+2021,3,Qassim,Non-Saudi,Female,36229,1191
+2021,3,Jazan,Non-Saudi,Female,36888,1562
+2021,3,Tabuk,Non-Saudi,Female,28009,1195
+2021,3,Hail,Non-Saudi,Female,18474,832
+2021,3,Najran,Non-Saudi,Female,18736,759
+2021,3,Al-Jouf,Non-Saudi,Female,18723,841
+2021,3,Al-Bahah,Non-Saudi,Female,9220,424
+2021,3,Northern Borders,Non-Saudi,Female,9283,391
+2021,4,Riyadh,Saudi,Male,860038,56594
+2021,4,Makkah,Saudi,Male,716176,38286
+2021,4,Eastern Province,Saudi,Male,452397,35170
+2021,4,Madinah,Saudi,Male,178881,13923
+2021,4,Asir,Saudi,Male,210064,11230
+2021,4,Qassim,Saudi,Male,123261,6488
+2021,4,Jazan,Saudi,Male,120639,8154
+2021,4,Tabuk,Saudi,Male,89077,5822
+2021,4,Hail,Saudi,Male,59935,4138
+2021,4,Najran,Saudi,Male,59571,3394
+2021,4,Al-Jouf,Saudi,Male,60630,4920
+2021,4,Al-Bahah,Saudi,Male,30396,2276
+2021,4,Northern Borders,Saudi,Male,30528,2073
+2021,4,Riyadh,Saudi,Female,382342,67340
+2021,4,Makkah,Saudi,Female,321179,51090
+2021,4,Eastern Province,Saudi,Female,204282,37454
+2021,4,Madinah,Saudi,Female,81300,15315
+2021,4,Asir,Saudi,Female,95941,14230
+2021,4,Qassim,Saudi,Female,54684,8896
+2021,4,Jazan,Saudi,Female,55341,9427
+2021,4,Tabuk,Saudi,Female,40330,6984
+2021,4,Hail,Saudi,Female,26851,4520
+2021,4,Najran,Saudi,Female,27006,4416
+2021,4,Al-Jouf,Saudi,Female,27111,4910
+2021,4,Al-Bahah,Saudi,Female,13478,2422
+2021,4,Northern Borders,Saudi,Female,13450,2423
+2021,4,Riyadh,Non-Saudi,Male,2579539,47184
+2021,4,Makkah,Non-Saudi,Male,2193693,25987
+2021,4,Eastern Province,Non-Saudi,Male,1367965,11964
+2021,4,Madinah,Non-Saudi,Male,543524,6373
+2021,4,Asir,Non-Saudi,Male,628506,4168
+2021,4,Qassim,Non-Saudi,Male,372281,4334
+2021,4,Jazan,Non-Saudi,Male,372154,6118
+2021,4,Tabuk,Non-Saudi,Male,277716,3177
+2021,4,Hail,Non-Saudi,Male,184669,3148
+2021,4,Najran,Non-Saudi,Male,182647,2654
+2021,4,Al-Jouf,Non-Saudi,Male,184746,2838
+2021,4,Al-Bahah,Non-Saudi,Male,90822,1200
+2021,4,Northern Borders,Non-Saudi,Male,91933,1475
+2021,4,Riyadh,Non-Saudi,Female,260949,11093
+2021,4,Makkah,Non-Saudi,Female,226744,9310
+2021,4,Eastern Province,Non-Saudi,Female,143098,6773
+2021,4,Madinah,Non-Saudi,Female,55800,2735
+2021,4,Asir,Non-Saudi,Female,65409,2626
+2021,4,Qassim,Non-Saudi,Female,37602,1404
+2021,4,Jazan,Non-Saudi,Female,36897,1531
+2021,4,Tabuk,Non-Saudi,Female,27743,1216
+2021,4,Hail,Non-Saudi,Female,19073,749
+2021,4,Najran,Non-Saudi,Female,18845,706
+2021,4,Al-Jouf,Non-Saudi,Female,18670,861
+2021,4,Al-Bahah,Non-Saudi,Female,9390,458
+2021,4,Northern Borders,Non-Saudi,Female,9349,419
+2022,1,Riyadh,Saudi,Male,859422,64494
+2022,1,Makkah,Saudi,Male,732640,41300
+2022,1,Eastern Province,Saudi,Male,459425,34685
+2022,1,Madinah,Saudi,Male,185201,15230
+2022,1,Asir,Saudi,Male,215921,10839
+2022,1,Qassim,Saudi,Male,124433,6502
+2022,1,Jazan,Saudi,Male,123113,8453
+2022,1,Tabuk,Saudi,Male,92013,5834
+2022,1,Hail,Saudi,Male,62321,4356
+2022,1,Najran,Saudi,Male,61194,3815
+2022,1,Al-Jouf,Saudi,Male,59996,4410
+2022,1,Al-Bahah,Saudi,Male,30908,2427
+2022,1,Northern Borders,Saudi,Male,30741,2023
+2022,1,Riyadh,Saudi,Female,384794,69135
+2022,1,Makkah,Saudi,Female,332619,52564
+2022,1,Eastern Province,Saudi,Female,205282,36504
+2022,1,Madinah,Saudi,Female,80719,14696
+2022,1,Asir,Saudi,Female,97034,13765
+2022,1,Qassim,Saudi,Female,54620,8242
+2022,1,Jazan,Saudi,Female,54453,9349
+2022,1,Tabuk,Saudi,Female,40378,6785
+2022,1,Hail,Saudi,Female,27699,4682
+2022,1,Najran,Saudi,Female,26810,4203
+2022,1,Al-Jouf,Saudi,Female,27831,4793
+2022,1,Al-Bahah,Saudi,Female,13698,2408
+2022,1,Northern Borders,Saudi,Female,13856,2338
+2022,1,Riyadh,Non-Saudi,Male,2615889,45066
+2022,1,Makkah,Non-Saudi,Male,2274175,26597
+2022,1,Eastern Province,Non-Saudi,Male,1400979,17016
+2022,1,Madinah,Non-Saudi,Male,564938,8347
+2022,1,Asir,Non-Saudi,Male,647689,6510
+2022,1,Qassim,Non-Saudi,Male,366378,4529
+2022,1,Jazan,Non-Saudi,Male,375796,6007
+2022,1,Tabuk,Non-Saudi,Male,274711,3755
+2022,1,Hail,Non-Saudi,Male,187478,1711
+2022,1,Najran,Non-Saudi,Male,184097,2832
+2022,1,Al-Jouf,Non-Saudi,Male,186600,3386
+2022,1,Al-Bahah,Non-Saudi,Male,94779,1713
+2022,1,Northern Borders,Non-Saudi,Male,93661,2163
+2022,1,Riyadh,Non-Saudi,Female,265888,10566
+2022,1,Makkah,Non-Saudi,Female,229369,9225
+2022,1,Eastern Province,Non-Saudi,Female,141993,5694
+2022,1,Madinah,Non-Saudi,Female,58417,2608
+2022,1,Asir,Non-Saudi,Female,66127,2610
+2022,1,Qassim,Non-Saudi,Female,38024,1427
+2022,1,Jazan,Non-Saudi,Female,38279,1448
+2022,1,Tabuk,Non-Saudi,Female,28650,1329
+2022,1,Hail,Non-Saudi,Female,19121,769
+2022,1,Najran,Non-Saudi,Female,18936,722
+2022,1,Al-Jouf,Non-Saudi,Female,18984,804
+2022,1,Al-Bahah,Non-Saudi,Female,9604,366
+2022,1,Northern Borders,Non-Saudi,Female,9598,388
+2022,2,Riyadh,Saudi,Male,855838,58861
+2022,2,Makkah,Saudi,Male,740530,44252
+2022,2,Eastern Province,Saudi,Male,461146,33646
+2022,2,Madinah,Saudi,Male,184220,14922
+2022,2,Asir,Saudi,Male,209734,9441
+2022,2,Qassim,Saudi,Male,122247,6668
+2022,2,Jazan,Saudi,Male,122019,8652
+2022,2,Tabuk,Saudi,Male,92699,6339
+2022,2,Hail,Saudi,Male,59156,3984
+2022,2,Najran,Saudi,Male,60801,3223
+2022,2,Al-Jouf,Saudi,Male,60959,5047
+2022,2,Al-Bahah,Saudi,Male,30120,2375
+2022,2,Northern Borders,Saudi,Male,30172,2030
+2022,2,Riyadh,Saudi,Female,387857,65753
+2022,2,Makkah,Saudi,Female,329123,49173
+2022,2,Eastern Province,Saudi,Female,208569,37191
+2022,2,Madinah,Saudi,Female,81753,14758
+2022,2,Asir,Saudi,Female,94206,13908
+2022,2,Qassim,Saudi,Female,54425,8232
+2022,2,Jazan,Saudi,Female,54333,9089
+2022,2,Tabuk,Saudi,Female,41236,6782
+2022,2,Hail,Saudi,Female,27479,4596
+2022,2,Najran,Saudi,Female,27441,4281
+2022,2,Al-Jouf,Saudi,Female,27909,4838
+2022,2,Al-Bahah,Saudi,Female,13823,2501
+2022,2,Northern Borders,Saudi,Female,13534,2368
+2022,2,Riyadh,Non-Saudi,Male,2613029,47935
+2022,2,Makkah,Non-Saudi,Male,2218284,25626
+2022,2,Eastern Province,Non-Saudi,Male,1383136,24444
+2022,2,Madinah,Non-Saudi,Male,562184,9839
+2022,2,Asir,Non-Saudi,Male,640923,8006
+2022,2,Qassim,Non-Saudi,Male,373015,5050
+2022,2,Jazan,Non-Saudi,Male,372366,5285
+2022,2,Tabuk,Non-Saudi,Male,274633,3113
+2022,2,Hail,Non-Saudi,Male,181783,2794
+2022,2,Najran,Non-Saudi,Male,184651,2093
+2022,2,Al-Jouf,Non-Saudi,Male,179343,2344
+2022,2,Al-Bahah,Non-Saudi,Male,93438,1362
+2022,2,Northern Borders,Non-Saudi,Male,92736,991
+2022,2,Riyadh,Non-Saudi,Female,268414,11112
+2022,2,Makkah,Non-Saudi,Female,227464,10368
+2022,2,Eastern Province,Non-Saudi,Female,143904,6041
+2022,2,Madinah,Non-Saudi,Female,56365,2389
+2022,2,Asir,Non-Saudi,Female,66489,2400
+2022,2,Qassim,Non-Saudi,Female,37652,1596
+2022,2,Jazan,Non-Saudi,Female,37758,1824
+2022,2,Tabuk,Non-Saudi,Female,28377,1297
+2022,2,Hail,Non-Saudi,Female,18968,834
+2022,2,Najran,Non-Saudi,Female,18764,685
+2022,2,Al-Jouf,Non-Saudi,Female,18987,877
+2022,2,Al-Bahah,Non-Saudi,Female,9454,370
+2022,2,Northern Borders,Non-Saudi,Female,9322,345
+2022,3,Riyadh,Saudi,Male,831654,59867
+2022,3,Makkah,Saudi,Male,733837,40713
+2022,3,Eastern Province,Saudi,Male,443294,33882
+2022,3,Madinah,Saudi,Male,181123,15500
+2022,3,Asir,Saudi,Male,208571,9055
+2022,3,Qassim,Saudi,Male,123009,6609
+2022,3,Jazan,Saudi,Male,121627,8499
+2022,3,Tabuk,Saudi,Male,91008,6055
+2022,3,Hail,Saudi,Male,59983,4225
+2022,3,Najran,Saudi,Male,59642,3504
+2022,3,Al-Jouf,Saudi,Male,60581,4647
+2022,3,Al-Bahah,Saudi,Male,30230,2281
+2022,3,Northern Borders,Saudi,Male,29912,2026
+2022,3,Riyadh,Saudi,Female,375329,63665
+2022,3,Makkah,Saudi,Female,321560,49731
+2022,3,Eastern Province,Saudi,Female,200911,34618
+2022,3,Madinah,Saudi,Female,80817,14568
+2022,3,Asir,Saudi,Female,95193,13418
+2022,3,Qassim,Saudi,Female,54487,7794
+2022,3,Jazan,Saudi,Female,54194,9350
+2022,3,Tabuk,Saudi,Female,40717,6572
+2022,3,Hail,Saudi,Female,27257,4565
+2022,3,Najran,Saudi,Female,26567,3978
+2022,3,Al-Jouf,Saudi,Female,27165,4711
+2022,3,Al-Bahah,Saudi,Female,13732,2381
+2022,3,Northern Borders,Saudi,Female,13292,2153
+2022,3,Riyadh,Non-Saudi,Male,2498409,36549
+2022,3,Makkah,Non-Saudi,Male,2197894,23805
+2022,3,Eastern Province,Non-Saudi,Male,1391125,27818
+2022,3,Madinah,Non-Saudi,Male,549573,5745
+2022,3,Asir,Non-Saudi,Male,646227,7486
+2022,3,Qassim,Non-Saudi,Male,368143,5308
+2022,3,Jazan,Non-Saudi,Male,362732,7593
+2022,3,Tabuk,Non-Saudi,Male,272614,4386
+2022,3,Hail,Non-Saudi,Male,180407,2123
+2022,3,Najran,Non-Saudi,Male,186286,2193
+2022,3,Al-Jouf,Non-Saudi,Male,185045,3224
+2022,3,Al-Bahah,Non-Saudi,Male,91655,1884
+2022,3,Northern Borders,Non-Saudi,Male,91535,862
+2022,3,Riyadh,Non-Saudi,Female,260633,11255
+2022,3,Makkah,Non-Saudi,Female,226100,7598
+2022,3,Eastern Province,Non-Saudi,Female,139736,5709
+2022,3,Madinah,Non-Saudi,Female,56096,2184
+2022,3,Asir,Non-Saudi,Female,65273,2215
+2022,3,Qassim,Non-Saudi,Female,37824,1517
+2022,3,Jazan,Non-Saudi,Female,37480,1497
+2022,3,Tabuk,Non-Saudi,Female,28191,1060
+2022,3,Hail,Non-Saudi,Female,18552,704
+2022,3,Najran,Non-Saudi,Female,18648,658
+2022,3,Al-Jouf,Non-Saudi,Female,18798,848
+2022,3,Al-Bahah,Non-Saudi,Female,9235,395
+2022,3,Northern Borders,Non-Saudi,Female,9363,393
+2022,4,Riyadh,Saudi,Male,857613,57285
+2022,4,Makkah,Saudi,Male,725911,40004
+2022,4,Eastern Province,Saudi,Male,464222,32432
+2022,4,Madinah,Saudi,Male,184434,15189
+2022,4,Asir,Saudi,Male,214103,9793
+2022,4,Qassim,Saudi,Male,121671,6268
+2022,4,Jazan,Saudi,Male,120546,7474
+2022,4,Tabuk,Saudi,Male,92765,5635
+2022,4,Hail,Saudi,Male,60987,3851
+2022,4,Najran,Saudi,Male,60402,3427
+2022,4,Al-Jouf,Saudi,Male,60819,4816
+2022,4,Al-Bahah,Saudi,Male,30772,2394
+2022,4,Northern Borders,Saudi,Male,30706,2242
+2022,4,Riyadh,Saudi,Female,380392,63142
+2022,4,Makkah,Saudi,Female,333302,51266
+2022,4,Eastern Province,Saudi,Female,203052,34634
+2022,4,Madinah,Saudi,Female,83511,14640
+2022,4,Asir,Saudi,Female,96312,13333
+2022,4,Qassim,Saudi,Female,54717,8084
+2022,4,Jazan,Saudi,Female,54790,8980
+2022,4,Tabuk,Saudi,Female,41229,6459
+2022,4,Hail,Saudi,Female,27610,4722
+2022,4,Najran,Saudi,Female,26976,4134
+2022,4,Al-Jouf,Saudi,Female,27255,4764
+2022,4,Al-Bahah,Saudi,Female,13738,2392
+2022,4,Northern Borders,Saudi,Female,13893,2277
+2022,4,Riyadh,Non-Saudi,Male,2632214,21580
+2022,4,Makkah,Non-Saudi,Male,2266410,29756
+2022,4,Eastern Province,Non-Saudi,Male,1409359,17816
+2022,4,Madinah,Non-Saudi,Male,553099,9511
+2022,4,Asir,Non-Saudi,Male,650577,6940
+2022,4,Qassim,Non-Saudi,Male,375854,2285
+2022,4,Jazan,Non-Saudi,Male,375442,5568
+2022,4,Tabuk,Non-Saudi,Male,278298,2596
+2022,4,Hail,Non-Saudi,Male,186846,1349
+2022,4,Najran,Non-Saudi,Male,187116,1493
+2022,4,Al-Jouf,Non-Saudi,Male,186010,3023
+2022,4,Al-Bahah,Non-Saudi,Male,94043,1489
+2022,4,Northern Borders,Non-Saudi,Male,92310,1213
+2022,4,Riyadh,Non-Saudi,Female,269579,11549
+2022,4,Makkah,Non-Saudi,Female,227283,8476
+2022,4,Eastern Province,Non-Saudi,Female,140367,6101
+2022,4,Madinah,Non-Saudi,Female,56037,2522
+2022,4,Asir,Non-Saudi,Female,66633,2864
+2022,4,Qassim,Non-Saudi,Female,37609,1394
+2022,4,Jazan,Non-Saudi,Female,38711,1718
+2022,4,Tabuk,Non-Saudi,Female,28322,1145
+2022,4,Hail,Non-Saudi,Female,19014,785
+2022,4,Najran,Non-Saudi,Female,18881,721
+2022,4,Al-Jouf,Non-Saudi,Female,18710,805
+2022,4,Al-Bahah,Non-Saudi,Female,9550,398
+2022,4,Northern Borders,Non-Saudi,Female,9353,408
+2023,1,Riyadh,Saudi,Male,872056,59717
+2023,1,Makkah,Saudi,Male,742672,37147
+2023,1,Eastern Province,Saudi,Male,460703,34273
+2023,1,Madinah,Saudi,Male,188478,14394
+2023,1,Asir,Saudi,Male,218613,9176
+2023,1,Qassim,Saudi,Male,124435,6340
+2023,1,Jazan,Saudi,Male,125211,8380
+2023,1,Tabuk,Saudi,Male,91631,5412
+2023,1,Hail,Saudi,Male,61733,3892
+2023,1,Najran,Saudi,Male,62318,3450
+2023,1,Al-Jouf,Saudi,Male,63537,4596
+2023,1,Al-Bahah,Saudi,Male,31095,2268
+2023,1,Northern Borders,Saudi,Male,30879,2106
+2023,1,Riyadh,Saudi,Female,380445,62533
+2023,1,Makkah,Saudi,Female,340212,49725
+2023,1,Eastern Province,Saudi,Female,209204,36000
+2023,1,Madinah,Saudi,Female,83328,14128
+2023,1,Asir,Saudi,Female,95159,13181
+2023,1,Qassim,Saudi,Female,55580,7855
+2023,1,Jazan,Saudi,Female,55714,8902
+2023,1,Tabuk,Saudi,Female,41512,6560
+2023,1,Hail,Saudi,Female,27449,4473
+2023,1,Najran,Saudi,Female,27433,4054
+2023,1,Al-Jouf,Saudi,Female,28357,4932
+2023,1,Al-Bahah,Saudi,Female,13924,2319
+2023,1,Northern Borders,Saudi,Female,13837,2228
+2023,1,Riyadh,Non-Saudi,Male,2637618,39192
+2023,1,Makkah,Non-Saudi,Male,2259270,25441
+2023,1,Eastern Province,Non-Saudi,Male,1392112,20397
+2023,1,Madinah,Non-Saudi,Male,570159,7157
+2023,1,Asir,Non-Saudi,Male,657908,4775
+2023,1,Qassim,Non-Saudi,Male,377081,3812
+2023,1,Jazan,Non-Saudi,Male,382226,6202
+2023,1,Tabuk,Non-Saudi,Male,278790,4364
+2023,1,Hail,Non-Saudi,Male,186872,2360
+2023,1,Najran,Non-Saudi,Male,188922,2055
+2023,1,Al-Jouf,Non-Saudi,Male,190012,2696
+2023,1,Al-Bahah,Non-Saudi,Male,93582,1338
+2023,1,Northern Borders,Non-Saudi,Male,93633,1672
+2023,1,Riyadh,Non-Saudi,Female,271351,12499
+2023,1,Makkah,Non-Saudi,Female,236374,8181
+2023,1,Eastern Province,Non-Saudi,Female,144560,5562
+2023,1,Madinah,Non-Saudi,Female,57334,2326
+2023,1,Asir,Non-Saudi,Female,66701,2159
+2023,1,Qassim,Non-Saudi,Female,38467,1286
+2023,1,Jazan,Non-Saudi,Female,38847,1467
+2023,1,Tabuk,Non-Saudi,Female,29703,1131
+2023,1,Hail,Non-Saudi,Female,19275,699
+2023,1,Najran,Non-Saudi,Female,19590,813
+2023,1,Al-Jouf,Non-Saudi,Female,19318,739
+2023,1,Al-Bahah,Non-Saudi,Female,9651,374
+2023,1,Northern Borders,Non-Saudi,Female,9771,418
+2023,2,Riyadh,Saudi,Male,863679,54280
+2023,2,Makkah,Saudi,Male,732317,41071
+2023,2,Eastern Province,Saudi,Male,467850,36882
+2023,2,Madinah,Saudi,Male,181954,14318
+2023,2,Asir,Saudi,Male,217904,8305
+2023,2,Qassim,Saudi,Male,123255,6372
+2023,2,Jazan,Saudi,Male,122894,7678
+2023,2,Tabuk,Saudi,Male,92148,5688
+2023,2,Hail,Saudi,Male,61541,3976
+2023,2,Najran,Saudi,Male,61359,3445
+2023,2,Al-Jouf,Saudi,Male,61905,4713
+2023,2,Al-Bahah,Saudi,Male,30690,2336
+2023,2,Northern Borders,Saudi,Male,30224,2077
+2023,2,Riyadh,Saudi,Female,386795,62381
+2023,2,Makkah,Saudi,Female,334726,46581
+2023,2,Eastern Province,Saudi,Female,203123,33988
+2023,2,Madinah,Saudi,Female,82879,14031
+2023,2,Asir,Saudi,Female,96252,13098
+2023,2,Qassim,Saudi,Female,55772,7994
+2023,2,Jazan,Saudi,Female,55113,8416
+2023,2,Tabuk,Saudi,Female,41761,6572
+2023,2,Hail,Saudi,Female,27806,4300
+2023,2,Najran,Saudi,Female,27815,4168
+2023,2,Al-Jouf,Saudi,Female,28059,4642
+2023,2,Al-Bahah,Saudi,Female,13783,2330
+2023,2,Northern Borders,Saudi,Female,13822,2142
+2023,2,Riyadh,Non-Saudi,Male,2629176,44084
+2023,2,Makkah,Non-Saudi,Male,2246248,27995
+2023,2,Eastern Province,Non-Saudi,Male,1399043,28731
+2023,2,Madinah,Non-Saudi,Male,556015,8226
+2023,2,Asir,Non-Saudi,Male,654652,8022
+2023,2,Qassim,Non-Saudi,Male,368445,2669
+2023,2,Jazan,Non-Saudi,Male,366424,5388
+2023,2,Tabuk,Non-Saudi,Male,277397,3436
+2023,2,Hail,Non-Saudi,Male,188260,2322
+2023,2,Najran,Non-Saudi,Male,187455,2128
+2023,2,Al-Jouf,Non-Saudi,Male,188280,3358
+2023,2,Al-Bahah,Non-Saudi,Male,92864,1454
+2023,2,Northern Borders,Non-Saudi,Male,94487,1478
+2023,2,Riyadh,Non-Saudi,Female,264042,11248
+2023,2,Makkah,Non-Saudi,Female,227039,9454
+2023,2,Eastern Province,Non-Saudi,Female,144924,6170
+2023,2,Madinah,Non-Saudi,Female,57472,2387
+2023,2,Asir,Non-Saudi,Female,67400,2299
+2023,2,Qassim,Non-Saudi,Female,38345,1510
+2023,2,Jazan,Non-Saudi,Female,38040,1459
+2023,2,Tabuk,Non-Saudi,Female,28348,1019
+2023,2,Hail,Non-Saudi,Female,18778,790
+2023,2,Najran,Non-Saudi,Female,19473,820
+2023,2,Al-Jouf,Non-Saudi,Female,18816,831
+2023,2,Al-Bahah,Non-Saudi,Female,9700,392
+2023,2,Northern Borders,Non-Saudi,Female,9573,326
+2023,3,Riyadh,Saudi,Male,859063,57098
+2023,3,Makkah,Saudi,Male,735847,35936
+2023,3,Eastern Province,Saudi,Male,461480,36032
+2023,3,Madinah,Saudi,Male,182157,13457
+2023,3,Asir,Saudi,Male,209576,8758
+2023,3,Qassim,Saudi,Male,121685,5564
+2023,3,Jazan,Saudi,Male,122951,8137
+2023,3,Tabuk,Saudi,Male,90810,5498
+2023,3,Hail,Saudi,Male,61854,4182
+2023,3,Najran,Saudi,Male,61119,3522
+2023,3,Al-Jouf,Saudi,Male,60488,4636
+2023,3,Al-Bahah,Saudi,Male,30644,2265
+2023,3,Northern Borders,Saudi,Male,30732,1981
+2023,3,Riyadh,Saudi,Female,386031,61885
+2023,3,Makkah,Saudi,Female,319602,46691
+2023,3,Eastern Province,Saudi,Female,199483,32348
+2023,3,Madinah,Saudi,Female,83145,13747
+2023,3,Asir,Saudi,Female,94610,12139
+2023,3,Qassim,Saudi,Female,55431,7406
+2023,3,Jazan,Saudi,Female,55487,8676
+2023,3,Tabuk,Saudi,Female,40660,6077
+2023,3,Hail,Saudi,Female,27155,4274
+2023,3,Najran,Saudi,Female,27635,3858
+2023,3,Al-Jouf,Saudi,Female,27323,4453
+2023,3,Al-Bahah,Saudi,Female,13894,2227
+2023,3,Northern Borders,Saudi,Female,13937,2170
+2023,3,Riyadh,Non-Saudi,Male,2569669,33147
+2023,3,Makkah,Non-Saudi,Male,2210603,17420
+2023,3,Eastern Province,Non-Saudi,Male,1394113,17172
+2023,3,Madinah,Non-Saudi,Male,544970,8348
+2023,3,Asir,Non-Saudi,Male,638252,4634
+2023,3,Qassim,Non-Saudi,Male,368035,3114
+2023,3,Jazan,Non-Saudi,Male,378843,5560
+2023,3,Tabuk,Non-Saudi,Male,279242,2265
+2023,3,Hail,Non-Saudi,Male,184491,2731
+2023,3,Najran,Non-Saudi,Male,183803,2734
+2023,3,Al-Jouf,Non-Saudi,Male,183472,2835
+2023,3,Al-Bahah,Non-Saudi,Male,92309,1529
+2023,3,Northern Borders,Non-Saudi,Male,92258,1250
+2023,3,Riyadh,Non-Saudi,Female,265269,10114
+2023,3,Makkah,Non-Saudi,Female,229017,8661
+2023,3,Eastern Province,Non-Saudi,Female,142318,5708
+2023,3,Madinah,Non-Saudi,Female,57432,2363
+2023,3,Asir,Non-Saudi,Female,66270,2335
+2023,3,Qassim,Non-Saudi,Female,38630,1254
+2023,3,Jazan,Non-Saudi,Female,38278,1310
+2023,3,Tabuk,Non-Saudi,Female,28551,1244
+2023,3,Hail,Non-Saudi,Female,19085,765
+2023,3,Najran,Non-Saudi,Female,18886,711
+2023,3,Al-Jouf,Non-Saudi,Female,18945,746
+2023,3,Al-Bahah,Non-Saudi,Female,9469,398
+2023,3,Northern Borders,Non-Saudi,Female,9423,352
+2023,4,Riyadh,Saudi,Male,856210,60216
+2023,4,Makkah,Saudi,Male,748072,40183
+2023,4,Eastern Province,Saudi,Male,469497,35104
+2023,4,Madinah,Saudi,Male,186733,14509
+2023,4,Asir,Saudi,Male,216806,8780
+2023,4,Qassim,Saudi,Male,126748,6150
+2023,4,Jazan,Saudi,Male,123177,8417
+2023,4,Tabuk,Saudi,Male,93236,5360
+2023,4,Hail,Saudi,Male,62697,4076
+2023,4,Najran,Saudi,Male,61312,3607
+2023,4,Al-Jouf,Saudi,Male,62389,4508
+2023,4,Al-Bahah,Saudi,Male,31552,2424
+2023,4,Northern Borders,Saudi,Male,30997,2203
+2023,4,Riyadh,Saudi,Female,389731,60826
+2023,4,Makkah,Saudi,Female,331322,46970
+2023,4,Eastern Province,Saudi,Female,209446,33836
+2023,4,Madinah,Saudi,Female,82722,13581
+2023,4,Asir,Saudi,Female,97210,12160
+2023,4,Qassim,Saudi,Female,54769,7589
+2023,4,Jazan,Saudi,Female,54141,8373
+2023,4,Tabuk,Saudi,Female,41491,6333
+2023,4,Hail,Saudi,Female,27656,4267
+2023,4,Najran,Saudi,Female,27683,3948
+2023,4,Al-Jouf,Saudi,Female,27998,4526
+2023,4,Al-Bahah,Saudi,Female,14035,2229
+2023,4,Northern Borders,Saudi,Female,13938,2175
+2023,4,Riyadh,Non-Saudi,Male,2651368,54567
+2023,4,Makkah,Non-Saudi,Male,2240463,16729
+2023,4,Eastern Province,Non-Saudi,Male,1397032,24982
+2023,4,Madinah,Non-Saudi,Male,567235,9452
+2023,4,Asir,Non-Saudi,Male,651101,7630
+2023,4,Qassim,Non-Saudi,Male,371675,5371
+2023,4,Jazan,Non-Saudi,Male,387035,6001
+2023,4,Tabuk,Non-Saudi,Male,283858,3367
+2023,4,Hail,Non-Saudi,Male,184736,2263
+2023,4,Najran,Non-Saudi,Male,186085,1435
+2023,4,Al-Jouf,Non-Saudi,Male,191382,3259
+2023,4,Al-Bahah,Non-Saudi,Male,94428,1420
+2023,4,Northern Borders,Non-Saudi,Male,93908,1611
+2023,4,Riyadh,Non-Saudi,Female,269297,11209
+2023,4,Makkah,Non-Saudi,Female,230449,8245
+2023,4,Eastern Province,Non-Saudi,Female,142283,5004
+2023,4,Madinah,Non-Saudi,Female,57574,2402
+2023,4,Asir,Non-Saudi,Female,66480,2294
+2023,4,Qassim,Non-Saudi,Female,38504,1144
+2023,4,Jazan,Non-Saudi,Female,38131,1557
+2023,4,Tabuk,Non-Saudi,Female,28974,1016
+2023,4,Hail,Non-Saudi,Female,19272,816
+2023,4,Najran,Non-Saudi,Female,19391,717
+2023,4,Al-Jouf,Non-Saudi,Female,19152,757
+2023,4,Al-Bahah,Non-Saudi,Female,9666,404
+2023,4,Northern Borders,Non-Saudi,Female,9681,386
+2024,1,Riyadh,Saudi,Male,886515,61117
+2024,1,Makkah,Saudi,Male,759613,41879
+2024,1,Eastern Province,Saudi,Male,467272,32046
+2024,1,Madinah,Saudi,Male,191333,14743
+2024,1,Asir,Saudi,Male,216060,8523
+2024,1,Qassim,Saudi,Male,126586,6144
+2024,1,Jazan,Saudi,Male,124973,8840
+2024,1,Tabuk,Saudi,Male,93226,5483
+2024,1,Hail,Saudi,Male,62941,4152
+2024,1,Najran,Saudi,Male,63120,3629
+2024,1,Al-Jouf,Saudi,Male,62933,4847
+2024,1,Al-Bahah,Saudi,Male,31323,2334
+2024,1,Northern Borders,Saudi,Male,31438,2089
+2024,1,Riyadh,Saudi,Female,397221,61697
+2024,1,Makkah,Saudi,Female,338014,45663
+2024,1,Eastern Province,Saudi,Female,211309,33582
+2024,1,Madinah,Saudi,Female,84629,14210
+2024,1,Asir,Saudi,Female,98028,12533
+2024,1,Qassim,Saudi,Female,56913,7664
+2024,1,Jazan,Saudi,Female,57627,8667
+2024,1,Tabuk,Saudi,Female,42370,6093
+2024,1,Hail,Saudi,Female,28056,4224
+2024,1,Najran,Saudi,Female,28394,3996
+2024,1,Al-Jouf,Saudi,Female,28510,4569
+2024,1,Al-Bahah,Saudi,Female,14031,2349
+2024,1,Northern Borders,Saudi,Female,14133,2101
+2024,1,Riyadh,Non-Saudi,Male,2649743,31541
+2024,1,Makkah,Non-Saudi,Male,2308507,24034
+2024,1,Eastern Province,Non-Saudi,Male,1431250,22343
+2024,1,Madinah,Non-Saudi,Male,575954,7900
+2024,1,Asir,Non-Saudi,Male,659892,6593
+2024,1,Qassim,Non-Saudi,Male,383472,4553
+2024,1,Jazan,Non-Saudi,Male,378096,6178
+2024,1,Tabuk,Non-Saudi,Male,283759,3313
+2024,1,Hail,Non-Saudi,Male,188791,3372
+2024,1,Najran,Non-Saudi,Male,191798,2641
+2024,1,Al-Jouf,Non-Saudi,Male,192968,4737
+2024,1,Al-Bahah,Non-Saudi,Male,93666,1279
+2024,1,Northern Borders,Non-Saudi,Male,94708,1099
+2024,1,Riyadh,Non-Saudi,Female,269950,10483
+2024,1,Makkah,Non-Saudi,Female,231061,8667
+2024,1,Eastern Province,Non-Saudi,Female,146267,6179
+2024,1,Madinah,Non-Saudi,Female,58774,2531
+2024,1,Asir,Non-Saudi,Female,67968,2765
+2024,1,Qassim,Non-Saudi,Female,39076,1184
+2024,1,Jazan,Non-Saudi,Female,38594,1315
+2024,1,Tabuk,Non-Saudi,Female,29243,1108
+2024,1,Hail,Non-Saudi,Female,19401,873
+2024,1,Najran,Non-Saudi,Female,19599,767
+2024,1,Al-Jouf,Non-Saudi,Female,19311,736
+2024,1,Al-Bahah,Non-Saudi,Female,9750,404
+2024,1,Northern Borders,Non-Saudi,Female,9565,369
+2024,2,Riyadh,Saudi,Male,873333,58960
+2024,2,Makkah,Saudi,Male,742377,37417
+2024,2,Eastern Province,Saudi,Male,466964,34452
+2024,2,Madinah,Saudi,Male,188248,14877
+2024,2,Asir,Saudi,Male,217660,8645
+2024,2,Qassim,Saudi,Male,125290,6353
+2024,2,Jazan,Saudi,Male,124203,8496
+2024,2,Tabuk,Saudi,Male,94475,6101
+2024,2,Hail,Saudi,Male,63481,3917
+2024,2,Najran,Saudi,Male,62381,3387
+2024,2,Al-Jouf,Saudi,Male,62311,4555
+2024,2,Al-Bahah,Saudi,Male,30723,2277
+2024,2,Northern Borders,Saudi,Male,30946,2029
+2024,2,Riyadh,Saudi,Female,388331,57418
+2024,2,Makkah,Saudi,Female,336305,45560
+2024,2,Eastern Province,Saudi,Female,210914,34392
+2024,2,Madinah,Saudi,Female,84112,13478
+2024,2,Asir,Saudi,Female,96805,11639
+2024,2,Qassim,Saudi,Female,56805,7334
+2024,2,Jazan,Saudi,Female,55336,8240
+2024,2,Tabuk,Saudi,Female,41902,5908
+2024,2,Hail,Saudi,Female,27875,4209
+2024,2,Najran,Saudi,Female,27735,3691
+2024,2,Al-Jouf,Saudi,Female,28223,4502
+2024,2,Al-Bahah,Saudi,Female,13893,2113
+2024,2,Northern Borders,Saudi,Female,13876,2055
+2024,2,Riyadh,Non-Saudi,Male,2680627,30885
+2024,2,Makkah,Non-Saudi,Male,2269286,30475
+2024,2,Eastern Province,Non-Saudi,Male,1385701,26055
+2024,2,Madinah,Non-Saudi,Male,561087,9625
+2024,2,Asir,Non-Saudi,Male,664069,8282
+2024,2,Qassim,Non-Saudi,Male,380620,1387
+2024,2,Jazan,Non-Saudi,Male,375564,5491
+2024,2,Tabuk,Non-Saudi,Male,283347,4129
+2024,2,Hail,Non-Saudi,Male,190761,2992
+2024,2,Najran,Non-Saudi,Male,188862,1192
+2024,2,Al-Jouf,Non-Saudi,Male,188405,3252
+2024,2,Al-Bahah,Non-Saudi,Male,93602,1653
+2024,2,Northern Borders,Non-Saudi,Male,95493,1379
+2024,2,Riyadh,Non-Saudi,Female,262693,9351
+2024,2,Makkah,Non-Saudi,Female,236664,8180
+2024,2,Eastern Province,Non-Saudi,Female,142296,6290
+2024,2,Madinah,Non-Saudi,Female,58078,2571
+2024,2,Asir,Non-Saudi,Female,67937,2405
+2024,2,Qassim,Non-Saudi,Female,38854,1464
+2024,2,Jazan,Non-Saudi,Female,39595,1660
+2024,2,Tabuk,Non-Saudi,Female,28576,1122
+2024,2,Hail,Non-Saudi,Female,19578,828
+2024,2,Najran,Non-Saudi,Female,19274,774
+2024,2,Al-Jouf,Non-Saudi,Female,19536,948
+2024,2,Al-Bahah,Non-Saudi,Female,9606,375
+2024,2,Northern Borders,Non-Saudi,Female,9649,361
+2024,3,Riyadh,Saudi,Male,859342,51018
+2024,3,Makkah,Saudi,Male,739963,38943
+2024,3,Eastern Province,Saudi,Male,462205,36427
+2024,3,Madinah,Saudi,Male,185823,14710
+2024,3,Asir,Saudi,Male,217332,9360
+2024,3,Qassim,Saudi,Male,124212,6519
+2024,3,Jazan,Saudi,Male,123935,8306
+2024,3,Tabuk,Saudi,Male,93240,5533
+2024,3,Hail,Saudi,Male,62184,4384
+2024,3,Najran,Saudi,Male,61765,3398
+2024,3,Al-Jouf,Saudi,Male,62712,4890
+2024,3,Al-Bahah,Saudi,Male,30970,2050
+2024,3,Northern Borders,Saudi,Male,31126,1809
+2024,3,Riyadh,Saudi,Female,394395,58830
+2024,3,Makkah,Saudi,Female,336486,43681
+2024,3,Eastern Province,Saudi,Female,204990,31730
+2024,3,Madinah,Saudi,Female,83261,12890
+2024,3,Asir,Saudi,Female,97253,12632
+2024,3,Qassim,Saudi,Female,55989,7420
+2024,3,Jazan,Saudi,Female,55995,8454
+2024,3,Tabuk,Saudi,Female,41565,5613
+2024,3,Hail,Saudi,Female,27711,4080
+2024,3,Najran,Saudi,Female,27494,3691
+2024,3,Al-Jouf,Saudi,Female,27571,4413
+2024,3,Al-Bahah,Saudi,Female,13986,2186
+2024,3,Northern Borders,Saudi,Female,13968,2035
+2024,3,Riyadh,Non-Saudi,Male,2636275,28935
+2024,3,Makkah,Non-Saudi,Male,2205900,25929
+2024,3,Eastern Province,Non-Saudi,Male,1414072,27191
+2024,3,Madinah,Non-Saudi,Male,572661,11893
+2024,3,Asir,Non-Saudi,Male,651205,5249
+2024,3,Qassim,Non-Saudi,Male,377674,6900
+2024,3,Jazan,Non-Saudi,Male,381431,6662
+2024,3,Tabuk,Non-Saudi,Male,280808,2918
+2024,3,Hail,Non-Saudi,Male,189417,1981
+2024,3,Najran,Non-Saudi,Male,187486,2139
+2024,3,Al-Jouf,Non-Saudi,Male,190928,2835
+2024,3,Al-Bahah,Non-Saudi,Male,91675,1575
+2024,3,Northern Borders,Non-Saudi,Male,93310,1314
+2024,3,Riyadh,Non-Saudi,Female,268854,10300
+2024,3,Makkah,Non-Saudi,Female,232469,7278
+2024,3,Eastern Province,Non-Saudi,Female,143409,6059
+2024,3,Madinah,Non-Saudi,Female,57307,2053
+2024,3,Asir,Non-Saudi,Female,67722,2512
+2024,3,Qassim,Non-Saudi,Female,38424,1129
+2024,3,Jazan,Non-Saudi,Female,38712,1306
+2024,3,Tabuk,Non-Saudi,Female,28920,1012
+2024,3,Hail,Non-Saudi,Female,18998,704
+2024,3,Najran,Non-Saudi,Female,19185,660
+2024,3,Al-Jouf,Non-Saudi,Female,19334,757
+2024,3,Al-Bahah,Non-Saudi,Female,9704,399
+2024,3,Northern Borders,Non-Saudi,Female,9543,343
+2024,4,Riyadh,Saudi,Male,863961,58774
+2024,4,Makkah,Saudi,Male,750273,32940
+2024,4,Eastern Province,Saudi,Male,468068,32672
+2024,4,Madinah,Saudi,Male,191202,13323
+2024,4,Asir,Saudi,Male,216443,9397
+2024,4,Qassim,Saudi,Male,127193,5805
+2024,4,Jazan,Saudi,Male,124697,8340
+2024,4,Tabuk,Saudi,Male,91928,4975
+2024,4,Hail,Saudi,Male,62569,4251
+2024,4,Najran,Saudi,Male,62472,3346
+2024,4,Al-Jouf,Saudi,Male,63457,5100
+2024,4,Al-Bahah,Saudi,Male,31192,2270
+2024,4,Northern Borders,Saudi,Male,31944,1908
+2024,4,Riyadh,Saudi,Female,397827,56930
+2024,4,Makkah,Saudi,Female,337872,43684
+2024,4,Eastern Province,Saudi,Female,208933,31038
+2024,4,Madinah,Saudi,Female,84615,13265
+2024,4,Asir,Saudi,Female,98317,11729
+2024,4,Qassim,Saudi,Female,56576,7013
+2024,4,Jazan,Saudi,Female,56670,8302
+2024,4,Tabuk,Saudi,Female,43289,5956
+2024,4,Hail,Saudi,Female,27998,4049
+2024,4,Najran,Saudi,Female,28358,3705
+2024,4,Al-Jouf,Saudi,Female,28014,4333
+2024,4,Al-Bahah,Saudi,Female,13947,2100
+2024,4,Northern Borders,Saudi,Female,14076,2059
+2024,4,Riyadh,Non-Saudi,Male,2649475,23591
+2024,4,Makkah,Non-Saudi,Male,2241002,16641
+2024,4,Eastern Province,Non-Saudi,Male,1409243,21191
+2024,4,Madinah,Non-Saudi,Male,564407,7817
+2024,4,Asir,Non-Saudi,Male,661239,5089
+2024,4,Qassim,Non-Saudi,Male,385835,4846
+2024,4,Jazan,Non-Saudi,Male,380860,4808
+2024,4,Tabuk,Non-Saudi,Male,284362,3960
+2024,4,Hail,Non-Saudi,Male,191512,2095
+2024,4,Najran,Non-Saudi,Male,190469,1059
+2024,4,Al-Jouf,Non-Saudi,Male,190802,3453
+2024,4,Al-Bahah,Non-Saudi,Male,94933,1995
+2024,4,Northern Borders,Non-Saudi,Male,94361,1369
+2024,4,Riyadh,Non-Saudi,Female,272520,10500
+2024,4,Makkah,Non-Saudi,Female,233405,8385
+2024,4,Eastern Province,Non-Saudi,Female,147283,6486
+2024,4,Madinah,Non-Saudi,Female,58417,2500
+2024,4,Asir,Non-Saudi,Female,67676,2417
+2024,4,Qassim,Non-Saudi,Female,38649,1478
+2024,4,Jazan,Non-Saudi,Female,39806,1514
+2024,4,Tabuk,Non-Saudi,Female,28569,1020
+2024,4,Hail,Non-Saudi,Female,19713,783
+2024,4,Najran,Non-Saudi,Female,19521,763
+2024,4,Al-Jouf,Non-Saudi,Female,19567,858
+2024,4,Al-Bahah,Non-Saudi,Female,9826,438
+2024,4,Northern Borders,Non-Saudi,Female,9771,400
+2025,1,Riyadh,Saudi,Male,887134,57533
+2025,1,Makkah,Saudi,Male,775762,39695
+2025,1,Eastern Province,Saudi,Male,480552,34781
+2025,1,Madinah,Saudi,Male,189567,14089
+2025,1,Asir,Saudi,Male,225661,9309
+2025,1,Qassim,Saudi,Male,124948,5839
+2025,1,Jazan,Saudi,Male,129390,8267
+2025,1,Tabuk,Saudi,Male,93626,6075
+2025,1,Hail,Saudi,Male,63996,4005
+2025,1,Najran,Saudi,Male,63326,3547
+2025,1,Al-Jouf,Saudi,Male,63217,4868
+2025,1,Al-Bahah,Saudi,Male,31953,2335
+2025,1,Northern Borders,Saudi,Male,31827,2014
+2025,1,Riyadh,Saudi,Female,403077,56858
+2025,1,Makkah,Saudi,Female,336374,43515
+2025,1,Eastern Province,Saudi,Female,215049,32353
+2025,1,Madinah,Saudi,Female,85828,12902
+2025,1,Asir,Saudi,Female,100512,11705
+2025,1,Qassim,Saudi,Female,56709,7000
+2025,1,Jazan,Saudi,Female,58138,7926
+2025,1,Tabuk,Saudi,Female,42954,5634
+2025,1,Hail,Saudi,Female,28462,3942
+2025,1,Najran,Saudi,Female,27899,3653
+2025,1,Al-Jouf,Saudi,Female,28385,4095
+2025,1,Al-Bahah,Saudi,Female,14366,2207
+2025,1,Northern Borders,Saudi,Female,14459,2051
+2025,1,Riyadh,Non-Saudi,Male,2701531,49481
+2025,1,Makkah,Non-Saudi,Male,2353471,34136
+2025,1,Eastern Province,Non-Saudi,Male,1432962,22935
+2025,1,Madinah,Non-Saudi,Male,581176,6061
+2025,1,Asir,Non-Saudi,Male,678240,10673
+2025,1,Qassim,Non-Saudi,Male,388224,5783
+2025,1,Jazan,Non-Saudi,Male,386461,5290
+2025,1,Tabuk,Non-Saudi,Male,290420,3018
+2025,1,Hail,Non-Saudi,Male,191019,3316
+2025,1,Najran,Non-Saudi,Male,195525,1677
+2025,1,Al-Jouf,Non-Saudi,Male,194745,3009
+2025,1,Al-Bahah,Non-Saudi,Male,96767,1630
+2025,1,Northern Borders,Non-Saudi,Male,97398,1364
+2025,1,Riyadh,Non-Saudi,Female,280060,11051
+2025,1,Makkah,Non-Saudi,Female,238191,7814
+2025,1,Eastern Province,Non-Saudi,Female,151140,6198
+2025,1,Madinah,Non-Saudi,Female,59600,2100
+2025,1,Asir,Non-Saudi,Female,68473,2522
+2025,1,Qassim,Non-Saudi,Female,39565,1145
+2025,1,Jazan,Non-Saudi,Female,39862,1454
+2025,1,Tabuk,Non-Saudi,Female,30007,1104
+2025,1,Hail,Non-Saudi,Female,19767,816
+2025,1,Najran,Non-Saudi,Female,19549,641
+2025,1,Al-Jouf,Non-Saudi,Female,19687,835
+2025,1,Al-Bahah,Non-Saudi,Female,9732,337
+2025,1,Northern Borders,Non-Saudi,Female,9944,359
+2025,2,Riyadh,Saudi,Male,880222,53329
+2025,2,Makkah,Saudi,Male,752304,37613
+2025,2,Eastern Province,Saudi,Male,477809,33060
+2025,2,Madinah,Saudi,Male,192500,13809
+2025,2,Asir,Saudi,Male,219413,9588
+2025,2,Qassim,Saudi,Male,126508,5720
+2025,2,Jazan,Saudi,Male,126045,8583
+2025,2,Tabuk,Saudi,Male,96069,5404
+2025,2,Hail,Saudi,Male,63094,3948
+2025,2,Najran,Saudi,Male,62498,3256
+2025,2,Al-Jouf,Saudi,Male,63124,4827
+2025,2,Al-Bahah,Saudi,Male,31941,2263
+2025,2,Northern Borders,Saudi,Male,31493,2056
+2025,2,Riyadh,Saudi,Female,393818,56285
+2025,2,Makkah,Saudi,Female,339247,41426
+2025,2,Eastern Province,Saudi,Female,210185,31706
+2025,2,Madinah,Saudi,Female,84754,13027
+2025,2,Asir,Saudi,Female,98525,11327
+2025,2,Qassim,Saudi,Female,57945,6878
+2025,2,Jazan,Saudi,Female,55517,7933
+2025,2,Tabuk,Saudi,Female,42092,5625
+2025,2,Hail,Saudi,Female,28130,3885
+2025,2,Najran,Saudi,Female,28026,3552
+2025,2,Al-Jouf,Saudi,Female,28423,4122
+2025,2,Al-Bahah,Saudi,Female,14049,2048
+2025,2,Northern Borders,Saudi,Female,13946,1911
+2025,2,Riyadh,Non-Saudi,Male,2684722,34989
+2025,2,Makkah,Non-Saudi,Male,2292222,25087
+2025,2,Eastern Province,Non-Saudi,Male,1427117,24795
+2025,2,Madinah,Non-Saudi,Male,582866,8372
+2025,2,Asir,Non-Saudi,Male,673637,5456
+2025,2,Qassim,Non-Saudi,Male,384477,5795
+2025,2,Jazan,Non-Saudi,Male,385025,3268
+2025,2,Tabuk,Non-Saudi,Male,288612,4745
+2025,2,Hail,Non-Saudi,Male,191114,3143
+2025,2,Najran,Non-Saudi,Male,190216,1331
+2025,2,Al-Jouf,Non-Saudi,Male,191809,1984
+2025,2,Al-Bahah,Non-Saudi,Male,95540,1837
+2025,2,Northern Borders,Non-Saudi,Male,93940,922
+2025,2,Riyadh,Non-Saudi,Female,271418,10325
+2025,2,Makkah,Non-Saudi,Female,234210,9181
+2025,2,Eastern Province,Non-Saudi,Female,148321,6050
+2025,2,Madinah,Non-Saudi,Female,58853,2409
+2025,2,Asir,Non-Saudi,Female,67971,2405
+2025,2,Qassim,Non-Saudi,Female,38743,1429
+2025,2,Jazan,Non-Saudi,Female,39643,1524
+2025,2,Tabuk,Non-Saudi,Female,29332,1113
+2025,2,Hail,Non-Saudi,Female,19029,730
+2025,2,Najran,Non-Saudi,Female,19567,691
+2025,2,Al-Jouf,Non-Saudi,Female,19728,777
+2025,2,Al-Bahah,Non-Saudi,Female,9683,377
+2025,2,Northern Borders,Non-Saudi,Female,9801,372
+2025,3,Riyadh,Saudi,Male,878885,60445
+2025,3,Makkah,Saudi,Male,743944,37232
+2025,3,Eastern Province,Saudi,Male,476134,31330
+2025,3,Madinah,Saudi,Male,188366,13474
+2025,3,Asir,Saudi,Male,218553,7840
+2025,3,Qassim,Saudi,Male,125139,6494
+2025,3,Jazan,Saudi,Male,123767,7429
+2025,3,Tabuk,Saudi,Male,92790,5882
+2025,3,Hail,Saudi,Male,62386,3851
+2025,3,Najran,Saudi,Male,62424,3054
+2025,3,Al-Jouf,Saudi,Male,62529,4998
+2025,3,Al-Bahah,Saudi,Male,31774,2185
+2025,3,Northern Borders,Saudi,Male,31541,1902
+2025,3,Riyadh,Saudi,Female,386359,54753
+2025,3,Makkah,Saudi,Female,341065,42858
+2025,3,Eastern Province,Saudi,Female,209731,30097
+2025,3,Madinah,Saudi,Female,84920,12522
+2025,3,Asir,Saudi,Female,97949,10454
+2025,3,Qassim,Saudi,Female,56256,6898
+2025,3,Jazan,Saudi,Female,55519,7687
+2025,3,Tabuk,Saudi,Female,42284,5643
+2025,3,Hail,Saudi,Female,28341,3761
+2025,3,Najran,Saudi,Female,27642,3404
+2025,3,Al-Jouf,Saudi,Female,28346,4080
+2025,3,Al-Bahah,Saudi,Female,13951,1937
+2025,3,Northern Borders,Saudi,Female,14294,1976
+2025,3,Riyadh,Non-Saudi,Male,2683149,45706
+2025,3,Makkah,Non-Saudi,Male,2295433,23347
+2025,3,Eastern Province,Non-Saudi,Male,1424084,19821
+2025,3,Madinah,Non-Saudi,Male,585601,10146
+2025,3,Asir,Non-Saudi,Male,662575,6701
+2025,3,Qassim,Non-Saudi,Male,376533,5568
+2025,3,Jazan,Non-Saudi,Male,377864,5747
+2025,3,Tabuk,Non-Saudi,Male,288325,3978
+2025,3,Hail,Non-Saudi,Male,190369,2549
+2025,3,Najran,Non-Saudi,Male,190082,1829
+2025,3,Al-Jouf,Non-Saudi,Male,189334,3777
+2025,3,Al-Bahah,Non-Saudi,Male,94991,1226
+2025,3,Northern Borders,Non-Saudi,Male,94604,1595
+2025,3,Riyadh,Non-Saudi,Female,274156,10860
+2025,3,Makkah,Non-Saudi,Female,232813,8480
+2025,3,Eastern Province,Non-Saudi,Female,144945,5540
+2025,3,Madinah,Non-Saudi,Female,58919,2479
+2025,3,Asir,Non-Saudi,Female,67411,2019
+2025,3,Qassim,Non-Saudi,Female,38945,1529
+2025,3,Jazan,Non-Saudi,Female,38157,1463
+2025,3,Tabuk,Non-Saudi,Female,28775,994
+2025,3,Hail,Non-Saudi,Female,19380,696
+2025,3,Najran,Non-Saudi,Female,19347,681
+2025,3,Al-Jouf,Non-Saudi,Female,19347,676
+2025,3,Al-Bahah,Non-Saudi,Female,9801,405
+2025,3,Northern Borders,Non-Saudi,Female,9808,321
+2025,4,Riyadh,Saudi,Male,891632,59904
+2025,4,Makkah,Saudi,Male,754121,36988
+2025,4,Eastern Province,Saudi,Male,475683,36167
+2025,4,Madinah,Saudi,Male,194161,13163
+2025,4,Asir,Saudi,Male,227786,8050
+2025,4,Qassim,Saudi,Male,128242,6256
+2025,4,Jazan,Saudi,Male,125732,8111
+2025,4,Tabuk,Saudi,Male,95145,5649
+2025,4,Hail,Saudi,Male,63645,4130
+2025,4,Najran,Saudi,Male,63546,3226
+2025,4,Al-Jouf,Saudi,Male,64194,4737
+2025,4,Al-Bahah,Saudi,Male,31981,2202
+2025,4,Northern Borders,Saudi,Male,31417,1904
+2025,4,Riyadh,Saudi,Female,396032,54856
+2025,4,Makkah,Saudi,Female,344910,41236
+2025,4,Eastern Province,Saudi,Female,216540,31531
+2025,4,Madinah,Saudi,Female,85602,12097
+2025,4,Asir,Saudi,Female,101196,11021
+2025,4,Qassim,Saudi,Female,57001,6604
+2025,4,Jazan,Saudi,Female,56423,7314
+2025,4,Tabuk,Saudi,Female,42967,5429
+2025,4,Hail,Saudi,Female,29336,3786
+2025,4,Najran,Saudi,Female,28107,3479
+2025,4,Al-Jouf,Saudi,Female,28900,4140
+2025,4,Al-Bahah,Saudi,Female,14314,1951
+2025,4,Northern Borders,Saudi,Female,14136,1839
+2025,4,Riyadh,Non-Saudi,Male,2646457,38062
+2025,4,Makkah,Non-Saudi,Male,2260351,15455
+2025,4,Eastern Province,Non-Saudi,Male,1437368,18121
+2025,4,Madinah,Non-Saudi,Male,580344,9561
+2025,4,Asir,Non-Saudi,Male,680422,7399
+2025,4,Qassim,Non-Saudi,Male,389765,3964
+2025,4,Jazan,Non-Saudi,Male,386538,5853
+2025,4,Tabuk,Non-Saudi,Male,289436,3285
+2025,4,Hail,Non-Saudi,Male,192044,2075
+2025,4,Najran,Non-Saudi,Male,193497,2123
+2025,4,Al-Jouf,Non-Saudi,Male,191406,2569
+2025,4,Al-Bahah,Non-Saudi,Male,95176,1723
+2025,4,Northern Borders,Non-Saudi,Male,96418,1048
+2025,4,Riyadh,Non-Saudi,Female,278119,9998
+2025,4,Makkah,Non-Saudi,Female,233150,8736
+2025,4,Eastern Province,Non-Saudi,Female,147004,5509
+2025,4,Madinah,Non-Saudi,Female,59143,2519
+2025,4,Asir,Non-Saudi,Female,68986,1974
+2025,4,Qassim,Non-Saudi,Female,39627,1281
+2025,4,Jazan,Non-Saudi,Female,40157,1494
+2025,4,Tabuk,Non-Saudi,Female,28899,1075
+2025,4,Hail,Non-Saudi,Female,20090,835
+2025,4,Najran,Non-Saudi,Female,20067,638
+2025,4,Al-Jouf,Non-Saudi,Female,19886,733
+2025,4,Al-Bahah,Non-Saudi,Female,9875,345
+2025,4,Northern Borders,Non-Saudi,Female,9790,343
+2019,1,Riyadh,Saudi,Male,837742,838242
+2019,1,Makkah,Saudi,Male,-10,44790
+2019,1,Eastern Province,Martian,Male,439532,38081
+2019,7,Madinah,Saudi,Male,177427,15211
+2019,1,Al-Jouf,Saudi,Male,58690,5130

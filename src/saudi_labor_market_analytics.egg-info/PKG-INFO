@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: saudi-labor-market-analytics
+Version: 1.0.0
+Summary: End-to-end data project: ETL, data quality, star schema, SQL analytics, forecast, API and dashboard
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: pandas>=2.2
+Requires-Dist: numpy>=1.26
+Requires-Dist: scikit-learn>=1.4
+Provides-Extra: api
+Requires-Dist: fastapi>=0.110; extra == "api"
+Requires-Dist: uvicorn[standard]>=0.29; extra == "api"
+Provides-Extra: dashboard
+Requires-Dist: streamlit>=1.33; extra == "dashboard"
+Provides-Extra: postgres
+Requires-Dist: psycopg2-binary>=2.9; extra == "postgres"
+Dynamic: license-file

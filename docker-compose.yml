@@ -1,0 +1,57 @@
+# PostgreSQL + pipeline + API + dashboard.
+#   docker compose up -d db
+#   docker compose run --rm pipeline
+#   docker compose up -d api dashboard
+x-env: &env
+  DATABASE_URL: postgresql://labor:labor@db:5432/labor
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: labor
+      POSTGRES_PASSWORD: labor
+      POSTGRES_DB: labor
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U labor -d labor"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  pipeline:
+    build: .
+    command: python -m labor_platform run --sample-if-missing
+    environment: *env
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+    profiles: ["tools"]
+
+  api:
+    build: .
+    command: uvicorn labor_platform.api:app --host 0.0.0.0 --port 8000
+    environment: *env
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    environment: *env
+    ports:
+      - "8501:8501"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

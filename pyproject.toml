@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saudi-labor-market-analytics"
+version = "1.0.0"
+description = "End-to-end data project: ETL, data quality, star schema, SQL analytics, forecast, API and dashboard"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn[standard]>=0.29"]
+dashboard = ["streamlit>=1.33"]
+postgres = ["psycopg2-binary>=2.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

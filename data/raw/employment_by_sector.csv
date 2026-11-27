@@ -1,0 +1,673 @@
+year,quarter,sector,nationality,employed
+2019,1,Wholesale and Retail Trade,Saudi,367624
+2019,1,Construction,Saudi,255205
+2019,1,Manufacturing,Saudi,198674
+2019,1,Education,Saudi,347456
+2019,1,Health and Social Work,Saudi,352321
+2019,1,Public Administration,Saudi,30776
+2019,1,Accommodation and Food Services,Saudi,432223
+2019,1,Transport and Storage,Saudi,153280
+2019,1,Information and Communication,Saudi,418695
+2019,1,Financial and Insurance,Saudi,197323
+2019,1,Professional and Technical Services,Saudi,273097
+2019,1,Other Services,Saudi,273329
+2019,1,Wholesale and Retail Trade,Non-Saudi,795918
+2019,1,Construction,Non-Saudi,722180
+2019,1,Manufacturing,Non-Saudi,567152
+2019,1,Education,Non-Saudi,1168746
+2019,1,Health and Social Work,Non-Saudi,448783
+2019,1,Public Administration,Non-Saudi,1224428
+2019,1,Accommodation and Food Services,Non-Saudi,96068
+2019,1,Transport and Storage,Non-Saudi,1017155
+2019,1,Information and Communication,Non-Saudi,983670
+2019,1,Financial and Insurance,Non-Saudi,532649
+2019,1,Professional and Technical Services,Non-Saudi,748304
+2019,1,Other Services,Non-Saudi,994946
+2019,2,Wholesale and Retail Trade,Saudi,344359
+2019,2,Construction,Saudi,261945
+2019,2,Manufacturing,Saudi,193552
+2019,2,Education,Saudi,337810
+2019,2,Health and Social Work,Saudi,374670
+2019,2,Public Administration,Saudi,31849
+2019,2,Accommodation and Food Services,Saudi,470339
+2019,2,Transport and Storage,Saudi,148493
+2019,2,Information and Communication,Saudi,430879
+2019,2,Financial and Insurance,Saudi,192523
+2019,2,Professional and Technical Services,Saudi,256589
+2019,2,Other Services,Saudi,269299
+2019,2,Wholesale and Retail Trade,Non-Saudi,752776
+2019,2,Construction,Non-Saudi,692936
+2019,2,Manufacturing,Non-Saudi,531609
+2019,2,Education,Non-Saudi,1229347
+2019,2,Health and Social Work,Non-Saudi,414028
+2019,2,Public Administration,Non-Saudi,1285473
+2019,2,Accommodation and Food Services,Non-Saudi,92111
+2019,2,Transport and Storage,Non-Saudi,1091110
+2019,2,Information and Communication,Non-Saudi,970104
+2019,2,Financial and Insurance,Non-Saudi,559479
+2019,2,Professional and Technical Services,Non-Saudi,731677
+2019,2,Other Services,Non-Saudi,963269
+2019,3,Wholesale and Retail Trade,Saudi,377159
+2019,3,Construction,Saudi,268961
+2019,3,Manufacturing,Saudi,190888
+2019,3,Education,Saudi,360967
+2019,3,Health and Social Work,Saudi,386038
+2019,3,Public Administration,Saudi,34553
+2019,3,Accommodation and Food Services,Saudi,421957
+2019,3,Transport and Storage,Saudi,148554
+2019,3,Information and Communication,Saudi,408401
+2019,3,Financial and Insurance,Saudi,183236
+2019,3,Professional and Technical Services,Saudi,264212
+2019,3,Other Services,Saudi,279733
+2019,3,Wholesale and Retail Trade,Non-Saudi,766218
+2019,3,Construction,Non-Saudi,677950
+2019,3,Manufacturing,Non-Saudi,555600
+2019,3,Education,Non-Saudi,1205183
+2019,3,Health and Social Work,Non-Saudi,414376
+2019,3,Public Administration,Non-Saudi,1226897
+2019,3,Accommodation and Food Services,Non-Saudi,94757
+2019,3,Transport and Storage,Non-Saudi,1070637
+2019,3,Information and Communication,Non-Saudi,968964
+2019,3,Financial and Insurance,Non-Saudi,538101
+2019,3,Professional and Technical Services,Non-Saudi,792838
+2019,3,Other Services,Non-Saudi,1016336
+2019,4,Wholesale and Retail Trade,Saudi,373131
+2019,4,Construction,Saudi,269096
+2019,4,Manufacturing,Saudi,190840
+2019,4,Education,Saudi,350613
+2019,4,Health and Social Work,Saudi,383261
+2019,4,Public Administration,Saudi,33779
+2019,4,Accommodation and Food Services,Saudi,429944
+2019,4,Transport and Storage,Saudi,147850
+2019,4,Information and Communication,Saudi,422920
+2019,4,Financial and Insurance,Saudi,196688
+2019,4,Professional and Technical Services,Saudi,263816
+2019,4,Other Services,Saudi,275119
+2019,4,Wholesale and Retail Trade,Non-Saudi,799159
+2019,4,Construction,Non-Saudi,710615
+2019,4,Manufacturing,Non-Saudi,533964
+2019,4,Education,Non-Saudi,1162371
+2019,4,Health and Social Work,Non-Saudi,437733
+2019,4,Public Administration,Non-Saudi,1243718
+2019,4,Accommodation and Food Services,Non-Saudi,89604
+2019,4,Transport and Storage,Non-Saudi,1062315
+2019,4,Information and Communication,Non-Saudi,984111
+2019,4,Financial and Insurance,Non-Saudi,551053
+2019,4,Professional and Technical Services,Non-Saudi,763623
+2019,4,Other Services,Non-Saudi,1003553
+2020,1,Wholesale and Retail Trade,Saudi,353500
+2020,1,Construction,Saudi,270106
+2020,1,Manufacturing,Saudi,198622
+2020,1,Education,Saudi,362275
+2020,1,Health and Social Work,Saudi,399980
+2020,1,Public Administration,Saudi,34080
+2020,1,Accommodation and Food Services,Saudi,436201
+2020,1,Transport and Storage,Saudi,147753
+2020,1,Information and Communication,Saudi,419066
+2020,1,Financial and Insurance,Saudi,194857
+2020,1,Professional and Technical Services,Saudi,250829
+2020,1,Other Services,Saudi,282230
+2020,1,Wholesale and Retail Trade,Non-Saudi,840667
+2020,1,Construction,Non-Saudi,727917
+2020,1,Manufacturing,Non-Saudi,550737
+2020,1,Education,Non-Saudi,1162263
+2020,1,Health and Social Work,Non-Saudi,416539
+2020,1,Public Administration,Non-Saudi,1248041
+2020,1,Accommodation and Food Services,Non-Saudi,98347
+2020,1,Transport and Storage,Non-Saudi,1067689
+2020,1,Information and Communication,Non-Saudi,1010826
+2020,1,Financial and Insurance,Non-Saudi,535938
+2020,1,Professional and Technical Services,Non-Saudi,721762
+2020,1,Other Services,Non-Saudi,975073
+2020,2,Wholesale and Retail Trade,Saudi,354057
+2020,2,Construction,Saudi,277493
+2020,2,Manufacturing,Saudi,199946
+2020,2,Education,Saudi,341653
+2020,2,Health and Social Work,Saudi,398794
+2020,2,Public Administration,Saudi,34903
+2020,2,Accommodation and Food Services,Saudi,444287
+2020,2,Transport and Storage,Saudi,154277
+2020,2,Information and Communication,Saudi,404700
+2020,2,Financial and Insurance,Saudi,193135
+2020,2,Professional and Technical Services,Saudi,272181
+2020,2,Other Services,Saudi,286564
+2020,2,Wholesale and Retail Trade,Non-Saudi,821761
+2020,2,Construction,Non-Saudi,711246
+2020,2,Manufacturing,Non-Saudi,572505
+2020,2,Education,Non-Saudi,1207886
+2020,2,Health and Social Work,Non-Saudi,426363
+2020,2,Public Administration,Non-Saudi,1220054
+2020,2,Accommodation and Food Services,Non-Saudi,89251
+2020,2,Transport and Storage,Non-Saudi,1095743
+2020,2,Information and Communication,Non-Saudi,972153
+2020,2,Financial and Insurance,Non-Saudi,537915
+2020,2,Professional and Technical Services,Non-Saudi,749102
+2020,2,Other Services,Non-Saudi,965822
+2020,3,Wholesale and Retail Trade,Saudi,349589
+2020,3,Construction,Saudi,281212
+2020,3,Manufacturing,Saudi,189170
+2020,3,Education,Saudi,367446
+2020,3,Health and Social Work,Saudi,376574
+2020,3,Public Administration,Saudi,35140
+2020,3,Accommodation and Food Services,Saudi,457386
+2020,3,Transport and Storage,Saudi,147449
+2020,3,Information and Communication,Saudi,414024
+2020,3,Financial and Insurance,Saudi,202445
+2020,3,Professional and Technical Services,Saudi,268277
+2020,3,Other Services,Saudi,285816
+2020,3,Wholesale and Retail Trade,Non-Saudi,779890
+2020,3,Construction,Non-Saudi,738802
+2020,3,Manufacturing,Non-Saudi,554337
+2020,3,Education,Non-Saudi,1195976
+2020,3,Health and Social Work,Non-Saudi,443041
+2020,3,Public Administration,Non-Saudi,1294195
+2020,3,Accommodation and Food Services,Non-Saudi,92721
+2020,3,Transport and Storage,Non-Saudi,1041275
+2020,3,Information and Communication,Non-Saudi,943694
+2020,3,Financial and Insurance,Non-Saudi,546254
+2020,3,Professional and Technical Services,Non-Saudi,757598
+2020,3,Other Services,Non-Saudi,996042
+2020,4,Wholesale and Retail Trade,Saudi,359187
+2020,4,Construction,Saudi,262073
+2020,4,Manufacturing,Saudi,189987
+2020,4,Education,Saudi,359724
+2020,4,Health and Social Work,Saudi,389336
+2020,4,Public Administration,Saudi,34089
+2020,4,Accommodation and Food Services,Saudi,460393
+2020,4,Transport and Storage,Saudi,154404
+2020,4,Information and Communication,Saudi,431023
+2020,4,Financial and Insurance,Saudi,199121
+2020,4,Professional and Technical Services,Saudi,265370
+2020,4,Other Services,Saudi,282403
+2020,4,Wholesale and Retail Trade,Non-Saudi,792629
+2020,4,Construction,Non-Saudi,766616
+2020,4,Manufacturing,Non-Saudi,559407
+2020,4,Education,Non-Saudi,1208049
+2020,4,Health and Social Work,Non-Saudi,439343
+2020,4,Public Administration,Non-Saudi,1208565
+2020,4,Accommodation and Food Services,Non-Saudi,90771
+2020,4,Transport and Storage,Non-Saudi,1049111
+2020,4,Information and Communication,Non-Saudi,984983
+2020,4,Financial and Insurance,Non-Saudi,534074
+2020,4,Professional and Technical Services,Non-Saudi,756878
+2020,4,Other Services,Non-Saudi,1007444
+2021,1,Wholesale and Retail Trade,Saudi,390735
+2021,1,Construction,Saudi,264895
+2021,1,Manufacturing,Saudi,197412
+2021,1,Education,Saudi,349290
+2021,1,Health and Social Work,Saudi,388591
+2021,1,Public Administration,Saudi,33983
+2021,1,Accommodation and Food Services,Saudi,448062
+2021,1,Transport and Storage,Saudi,160257
+2021,1,Information and Communication,Saudi,423806
+2021,1,Financial and Insurance,Saudi,199497
+2021,1,Professional and Technical Services,Saudi,253077
+2021,1,Other Services,Saudi,290139
+2021,1,Wholesale and Retail Trade,Non-Saudi,784292
+2021,1,Construction,Non-Saudi,740901
+2021,1,Manufacturing,Non-Saudi,561525
+2021,1,Education,Non-Saudi,1193715
+2021,1,Health and Social Work,Non-Saudi,423999
+2021,1,Public Administration,Non-Saudi,1228584
+2021,1,Accommodation and Food Services,Non-Saudi,88485
+2021,1,Transport and Storage,Non-Saudi,1064132
+2021,1,Information and Communication,Non-Saudi,1065757
+2021,1,Financial and Insurance,Non-Saudi,534070
+2021,1,Professional and Technical Services,Non-Saudi,730843
+2021,1,Other Services,Non-Saudi,995634
+2021,2,Wholesale and Retail Trade,Saudi,369437
+2021,2,Construction,Saudi,265175
+2021,2,Manufacturing,Saudi,196319
+2021,2,Education,Saudi,351015
+2021,2,Health and Social Work,Saudi,378402
+2021,2,Public Administration,Saudi,34931
+2021,2,Accommodation and Food Services,Saudi,468550
+2021,2,Transport and Storage,Saudi,159903
+2021,2,Information and Communication,Saudi,430155
+2021,2,Financial and Insurance,Saudi,206768
+2021,2,Professional and Technical Services,Saudi,251614
+2021,2,Other Services,Saudi,300152
+2021,2,Wholesale and Retail Trade,Non-Saudi,805171
+2021,2,Construction,Non-Saudi,722958
+2021,2,Manufacturing,Non-Saudi,545547
+2021,2,Education,Non-Saudi,1146156
+2021,2,Health and Social Work,Non-Saudi,441106
+2021,2,Public Administration,Non-Saudi,1298684
+2021,2,Accommodation and Food Services,Non-Saudi,92153
+2021,2,Transport and Storage,Non-Saudi,1042506
+2021,2,Information and Communication,Non-Saudi,974373
+2021,2,Financial and Insurance,Non-Saudi,562813
+2021,2,Professional and Technical Services,Non-Saudi,771833
+2021,2,Other Services,Non-Saudi,1022722
+2021,3,Wholesale and Retail Trade,Saudi,354527
+2021,3,Construction,Saudi,263516
+2021,3,Manufacturing,Saudi,197202
+2021,3,Education,Saudi,365775
+2021,3,Health and Social Work,Saudi,382560
+2021,3,Public Administration,Saudi,34095
+2021,3,Accommodation and Food Services,Saudi,478734
+2021,3,Transport and Storage,Saudi,150888
+2021,3,Information and Communication,Saudi,431575
+2021,3,Financial and Insurance,Saudi,210508
+2021,3,Professional and Technical Services,Saudi,265135
+2021,3,Other Services,Saudi,290630
+2021,3,Wholesale and Retail Trade,Non-Saudi,816143
+2021,3,Construction,Non-Saudi,724363
+2021,3,Manufacturing,Non-Saudi,552666
+2021,3,Education,Non-Saudi,1154405
+2021,3,Health and Social Work,Non-Saudi,437385
+2021,3,Public Administration,Non-Saudi,1266133
+2021,3,Accommodation and Food Services,Non-Saudi,93802
+2021,3,Transport and Storage,Non-Saudi,1060908
+2021,3,Information and Communication,Non-Saudi,998739
+2021,3,Financial and Insurance,Non-Saudi,564569
+2021,3,Professional and Technical Services,Non-Saudi,737123
+2021,3,Other Services,Non-Saudi,1033893
+2021,4,Wholesale and Retail Trade,Saudi,355197
+2021,4,Construction,Saudi,281229
+2021,4,Manufacturing,Saudi,203261
+2021,4,Education,Saudi,347419
+2021,4,Health and Social Work,Saudi,407467
+2021,4,Public Administration,Saudi,36194
+2021,4,Accommodation and Food Services,Saudi,473855
+2021,4,Transport and Storage,Saudi,162341
+2021,4,Information and Communication,Saudi,431652
+2021,4,Financial and Insurance,Saudi,192389
+2021,4,Professional and Technical Services,Saudi,251480
+2021,4,Other Services,Saudi,295433
+2021,4,Wholesale and Retail Trade,Non-Saudi,829983
+2021,4,Construction,Non-Saudi,741528
+2021,4,Manufacturing,Non-Saudi,546864
+2021,4,Education,Non-Saudi,1210776
+2021,4,Health and Social Work,Non-Saudi,412893
+2021,4,Public Administration,Non-Saudi,1317889
+2021,4,Accommodation and Food Services,Non-Saudi,91713
+2021,4,Transport and Storage,Non-Saudi,1030696
+2021,4,Information and Communication,Non-Saudi,1009628
+2021,4,Financial and Insurance,Non-Saudi,548349
+2021,4,Professional and Technical Services,Non-Saudi,727413
+2021,4,Other Services,Non-Saudi,986526
+2022,1,Wholesale and Retail Trade,Saudi,374729
+2022,1,Construction,Saudi,280430
+2022,1,Manufacturing,Saudi,193589
+2022,1,Education,Saudi,373905
+2022,1,Health and Social Work,Saudi,383269
+2022,1,Public Administration,Saudi,34195
+2022,1,Accommodation and Food Services,Saudi,463731
+2022,1,Transport and Storage,Saudi,157989
+2022,1,Information and Communication,Saudi,435031
+2022,1,Financial and Insurance,Saudi,197415
+2022,1,Professional and Technical Services,Saudi,255503
+2022,1,Other Services,Saudi,300952
+2022,1,Wholesale and Retail Trade,Non-Saudi,804997
+2022,1,Construction,Non-Saudi,721189
+2022,1,Manufacturing,Non-Saudi,539587
+2022,1,Education,Non-Saudi,1236467
+2022,1,Health and Social Work,Non-Saudi,417785
+2022,1,Public Administration,Non-Saudi,1271940
+2022,1,Accommodation and Food Services,Non-Saudi,91804
+2022,1,Transport and Storage,Non-Saudi,1107351
+2022,1,Information and Communication,Non-Saudi,948207
+2022,1,Financial and Insurance,Non-Saudi,547881
+2022,1,Professional and Technical Services,Non-Saudi,772644
+2022,1,Other Services,Non-Saudi,1008553
+2022,2,Wholesale and Retail Trade,Saudi,358606
+2022,2,Construction,Saudi,278832
+2022,2,Manufacturing,Saudi,212608
+2022,2,Education,Saudi,360555
+2022,2,Health and Social Work,Saudi,402528
+2022,2,Public Administration,Saudi,31487
+2022,2,Accommodation and Food Services,Saudi,464865
+2022,2,Transport and Storage,Saudi,156018
+2022,2,Information and Communication,Saudi,424888
+2022,2,Financial and Insurance,Saudi,211496
+2022,2,Professional and Technical Services,Saudi,266684
+2022,2,Other Services,Saudi,295039
+2022,2,Wholesale and Retail Trade,Non-Saudi,797663
+2022,2,Construction,Non-Saudi,769697
+2022,2,Manufacturing,Non-Saudi,553980
+2022,2,Education,Non-Saudi,1225606
+2022,2,Health and Social Work,Non-Saudi,455821
+2022,2,Public Administration,Non-Saudi,1264659
+2022,2,Accommodation and Food Services,Non-Saudi,92213
+2022,2,Transport and Storage,Non-Saudi,1024844
+2022,2,Information and Communication,Non-Saudi,1035458
+2022,2,Financial and Insurance,Non-Saudi,538820
+2022,2,Professional and Technical Services,Non-Saudi,715675
+2022,2,Other Services,Non-Saudi,1008141
+2022,3,Wholesale and Retail Trade,Saudi,381522
+2022,3,Construction,Saudi,264523
+2022,3,Manufacturing,Saudi,209081
+2022,3,Education,Saudi,361049
+2022,3,Health and Social Work,Saudi,385077
+2022,3,Public Administration,Saudi,34053
+2022,3,Accommodation and Food Services,Saudi,468721
+2022,3,Transport and Storage,Saudi,154974
+2022,3,Information and Communication,Saudi,442294
+2022,3,Financial and Insurance,Saudi,201027
+2022,3,Professional and Technical Services,Saudi,274005
+2022,3,Other Services,Saudi,300195
+2022,3,Wholesale and Retail Trade,Non-Saudi,771685
+2022,3,Construction,Non-Saudi,737797
+2022,3,Manufacturing,Non-Saudi,557566
+2022,3,Education,Non-Saudi,1186681
+2022,3,Health and Social Work,Non-Saudi,461686
+2022,3,Public Administration,Non-Saudi,1285165
+2022,3,Accommodation and Food Services,Non-Saudi,94662
+2022,3,Transport and Storage,Non-Saudi,1133271
+2022,3,Information and Communication,Non-Saudi,997954
+2022,3,Financial and Insurance,Non-Saudi,546552
+2022,3,Professional and Technical Services,Non-Saudi,730904
+2022,3,Other Services,Non-Saudi,992846
+2022,4,Wholesale and Retail Trade,Saudi,367433
+2022,4,Construction,Saudi,273104
+2022,4,Manufacturing,Saudi,207655
+2022,4,Education,Saudi,365636
+2022,4,Health and Social Work,Saudi,401227
+2022,4,Public Administration,Saudi,35594
+2022,4,Accommodation and Food Services,Saudi,479570
+2022,4,Transport and Storage,Saudi,157426
+2022,4,Information and Communication,Saudi,428715
+2022,4,Financial and Insurance,Saudi,212763
+2022,4,Professional and Technical Services,Saudi,276791
+2022,4,Other Services,Saudi,283573
+2022,4,Wholesale and Retail Trade,Non-Saudi,766804
+2022,4,Construction,Non-Saudi,737213
+2022,4,Manufacturing,Non-Saudi,561642
+2022,4,Education,Non-Saudi,1184215
+2022,4,Health and Social Work,Non-Saudi,422843
+2022,4,Public Administration,Non-Saudi,1277747
+2022,4,Accommodation and Food Services,Non-Saudi,95686
+2022,4,Transport and Storage,Non-Saudi,1099353
+2022,4,Information and Communication,Non-Saudi,1030109
+2022,4,Financial and Insurance,Non-Saudi,568691
+2022,4,Professional and Technical Services,Non-Saudi,760300
+2022,4,Other Services,Non-Saudi,1006380
+2023,1,Wholesale and Retail Trade,Saudi,370557
+2023,1,Construction,Saudi,279750
+2023,1,Manufacturing,Saudi,203408
+2023,1,Education,Saudi,367419
+2023,1,Health and Social Work,Saudi,408291
+2023,1,Public Administration,Saudi,33590
+2023,1,Accommodation and Food Services,Saudi,447783
+2023,1,Transport and Storage,Saudi,157650
+2023,1,Information and Communication,Saudi,450708
+2023,1,Financial and Insurance,Saudi,217703
+2023,1,Professional and Technical Services,Saudi,278818
+2023,1,Other Services,Saudi,286823
+2023,1,Wholesale and Retail Trade,Non-Saudi,805447
+2023,1,Construction,Non-Saudi,684768
+2023,1,Manufacturing,Non-Saudi,560956
+2023,1,Education,Non-Saudi,1176138
+2023,1,Health and Social Work,Non-Saudi,446593
+2023,1,Public Administration,Non-Saudi,1304035
+2023,1,Accommodation and Food Services,Non-Saudi,95142
+2023,1,Transport and Storage,Non-Saudi,1070472
+2023,1,Information and Communication,Non-Saudi,1028945
+2023,1,Financial and Insurance,Non-Saudi,564145
+2023,1,Professional and Technical Services,Non-Saudi,769842
+2023,1,Other Services,Non-Saudi,1018733
+2023,2,Wholesale and Retail Trade,Saudi,376267
+2023,2,Construction,Saudi,275972
+2023,2,Manufacturing,Saudi,210146
+2023,2,Education,Saudi,376684
+2023,2,Health and Social Work,Saudi,382381
+2023,2,Public Administration,Saudi,35613
+2023,2,Accommodation and Food Services,Saudi,466515
+2023,2,Transport and Storage,Saudi,164760
+2023,2,Information and Communication,Saudi,431856
+2023,2,Financial and Insurance,Saudi,211410
+2023,2,Professional and Technical Services,Saudi,275335
+2023,2,Other Services,Saudi,308622
+2023,2,Wholesale and Retail Trade,Non-Saudi,830934
+2023,2,Construction,Non-Saudi,743133
+2023,2,Manufacturing,Non-Saudi,553495
+2023,2,Education,Non-Saudi,1201863
+2023,2,Health and Social Work,Non-Saudi,446457
+2023,2,Public Administration,Non-Saudi,1271372
+2023,2,Accommodation and Food Services,Non-Saudi,95465
+2023,2,Transport and Storage,Non-Saudi,1087525
+2023,2,Information and Communication,Non-Saudi,973104
+2023,2,Financial and Insurance,Non-Saudi,538288
+2023,2,Professional and Technical Services,Non-Saudi,762354
+2023,2,Other Services,Non-Saudi,1035483
+2023,3,Wholesale and Retail Trade,Saudi,383155
+2023,3,Construction,Saudi,298499
+2023,3,Manufacturing,Saudi,203396
+2023,3,Education,Saudi,373704
+2023,3,Health and Social Work,Saudi,412355
+2023,3,Public Administration,Saudi,35098
+2023,3,Accommodation and Food Services,Saudi,469180
+2023,3,Transport and Storage,Saudi,153702
+2023,3,Information and Communication,Saudi,438977
+2023,3,Financial and Insurance,Saudi,202905
+2023,3,Professional and Technical Services,Saudi,261364
+2023,3,Other Services,Saudi,296334
+2023,3,Wholesale and Retail Trade,Non-Saudi,782845
+2023,3,Construction,Non-Saudi,768158
+2023,3,Manufacturing,Non-Saudi,554286
+2023,3,Education,Non-Saudi,1234179
+2023,3,Health and Social Work,Non-Saudi,440686
+2023,3,Public Administration,Non-Saudi,1267752
+2023,3,Accommodation and Food Services,Non-Saudi,89597
+2023,3,Transport and Storage,Non-Saudi,1091348
+2023,3,Information and Communication,Non-Saudi,984371
+2023,3,Financial and Insurance,Non-Saudi,570849
+2023,3,Professional and Technical Services,Non-Saudi,776761
+2023,3,Other Services,Non-Saudi,992917
+2023,4,Wholesale and Retail Trade,Saudi,366983
+2023,4,Construction,Saudi,289958
+2023,4,Manufacturing,Saudi,218999
+2023,4,Education,Saudi,381872
+2023,4,Health and Social Work,Saudi,408582
+2023,4,Public Administration,Saudi,32965
+2023,4,Accommodation and Food Services,Saudi,449551
+2023,4,Transport and Storage,Saudi,162586
+2023,4,Information and Communication,Saudi,443108
+2023,4,Financial and Insurance,Saudi,203663
+2023,4,Professional and Technical Services,Saudi,277491
+2023,4,Other Services,Saudi,306071
+2023,4,Wholesale and Retail Trade,Non-Saudi,850766
+2023,4,Construction,Non-Saudi,742808
+2023,4,Manufacturing,Non-Saudi,562586
+2023,4,Education,Non-Saudi,1196061
+2023,4,Health and Social Work,Non-Saudi,463762
+2023,4,Public Administration,Non-Saudi,1226634
+2023,4,Accommodation and Food Services,Non-Saudi,96158
+2023,4,Transport and Storage,Non-Saudi,1076446
+2023,4,Information and Communication,Non-Saudi,993877
+2023,4,Financial and Insurance,Non-Saudi,570961
+2023,4,Professional and Technical Services,Non-Saudi,752755
+2023,4,Other Services,Non-Saudi,1035234
+2024,1,Wholesale and Retail Trade,Saudi,383968
+2024,1,Construction,Saudi,265847
+2024,1,Manufacturing,Saudi,213790
+2024,1,Education,Saudi,366395
+2024,1,Health and Social Work,Saudi,403717
+2024,1,Public Administration,Saudi,33383
+2024,1,Accommodation and Food Services,Saudi,478236
+2024,1,Transport and Storage,Saudi,156210
+2024,1,Information and Communication,Saudi,441957
+2024,1,Financial and Insurance,Saudi,205459
+2024,1,Professional and Technical Services,Saudi,288176
+2024,1,Other Services,Saudi,317900
+2024,1,Wholesale and Retail Trade,Non-Saudi,857553
+2024,1,Construction,Non-Saudi,751334
+2024,1,Manufacturing,Non-Saudi,533106
+2024,1,Education,Non-Saudi,1188679
+2024,1,Health and Social Work,Non-Saudi,423338
+2024,1,Public Administration,Non-Saudi,1308836
+2024,1,Accommodation and Food Services,Non-Saudi,92571
+2024,1,Transport and Storage,Non-Saudi,1076108
+2024,1,Information and Communication,Non-Saudi,1032927
+2024,1,Financial and Insurance,Non-Saudi,547850
+2024,1,Professional and Technical Services,Non-Saudi,755745
+2024,1,Other Services,Non-Saudi,1014321
+2024,2,Wholesale and Retail Trade,Saudi,390516
+2024,2,Construction,Saudi,297136
+2024,2,Manufacturing,Saudi,203780
+2024,2,Education,Saudi,379957
+2024,2,Health and Social Work,Saudi,398538
+2024,2,Public Administration,Saudi,35139
+2024,2,Accommodation and Food Services,Saudi,490950
+2024,2,Transport and Storage,Saudi,162875
+2024,2,Information and Communication,Saudi,430053
+2024,2,Financial and Insurance,Saudi,202868
+2024,2,Professional and Technical Services,Saudi,266163
+2024,2,Other Services,Saudi,310321
+2024,2,Wholesale and Retail Trade,Non-Saudi,758788
+2024,2,Construction,Non-Saudi,749651
+2024,2,Manufacturing,Non-Saudi,537949
+2024,2,Education,Non-Saudi,1210291
+2024,2,Health and Social Work,Non-Saudi,444653
+2024,2,Public Administration,Non-Saudi,1260581
+2024,2,Accommodation and Food Services,Non-Saudi,89455
+2024,2,Transport and Storage,Non-Saudi,1117930
+2024,2,Information and Communication,Non-Saudi,1042906
+2024,2,Financial and Insurance,Non-Saudi,522808
+2024,2,Professional and Technical Services,Non-Saudi,785527
+2024,2,Other Services,Non-Saudi,1076170
+2024,3,Wholesale and Retail Trade,Saudi,373215
+2024,3,Construction,Saudi,289350
+2024,3,Manufacturing,Saudi,205635
+2024,3,Education,Saudi,365297
+2024,3,Health and Social Work,Saudi,413904
+2024,3,Public Administration,Saudi,35795
+2024,3,Accommodation and Food Services,Saudi,490188
+2024,3,Transport and Storage,Saudi,163796
+2024,3,Information and Communication,Saudi,455747
+2024,3,Financial and Insurance,Saudi,212162
+2024,3,Professional and Technical Services,Saudi,275107
+2024,3,Other Services,Saudi,301404
+2024,3,Wholesale and Retail Trade,Non-Saudi,813391
+2024,3,Construction,Non-Saudi,757243
+2024,3,Manufacturing,Non-Saudi,561948
+2024,3,Education,Non-Saudi,1242217
+2024,3,Health and Social Work,Non-Saudi,448167
+2024,3,Public Administration,Non-Saudi,1284032
+2024,3,Accommodation and Food Services,Non-Saudi,98896
+2024,3,Transport and Storage,Non-Saudi,1106875
+2024,3,Information and Communication,Non-Saudi,1002318
+2024,3,Financial and Insurance,Non-Saudi,544162
+2024,3,Professional and Technical Services,Non-Saudi,734944
+2024,3,Other Services,Non-Saudi,1016879
+2024,4,Wholesale and Retail Trade,Saudi,396759
+2024,4,Construction,Saudi,289609
+2024,4,Manufacturing,Saudi,201291
+2024,4,Education,Saudi,378492
+2024,4,Health and Social Work,Saudi,429719
+2024,4,Public Administration,Saudi,35131
+2024,4,Accommodation and Food Services,Saudi,485486
+2024,4,Transport and Storage,Saudi,164769
+2024,4,Information and Communication,Saudi,434410
+2024,4,Financial and Insurance,Saudi,214086
+2024,4,Professional and Technical Services,Saudi,265623
+2024,4,Other Services,Saudi,299583
+2024,4,Wholesale and Retail Trade,Non-Saudi,798322
+2024,4,Construction,Non-Saudi,709977
+2024,4,Manufacturing,Non-Saudi,561681
+2024,4,Education,Non-Saudi,1207088
+2024,4,Health and Social Work,Non-Saudi,426415
+2024,4,Public Administration,Non-Saudi,1313561
+2024,4,Accommodation and Food Services,Non-Saudi,95021
+2024,4,Transport and Storage,Non-Saudi,1099097
+2024,4,Information and Communication,Non-Saudi,1026429
+2024,4,Financial and Insurance,Non-Saudi,556194
+2024,4,Professional and Technical Services,Non-Saudi,772366
+2024,4,Other Services,Non-Saudi,1059305
+2025,1,Wholesale and Retail Trade,Saudi,402337
+2025,1,Construction,Saudi,289454
+2025,1,Manufacturing,Saudi,201842
+2025,1,Education,Saudi,361743
+2025,1,Health and Social Work,Saudi,410915
+2025,1,Public Administration,Saudi,37233
+2025,1,Accommodation and Food Services,Saudi,479659
+2025,1,Transport and Storage,Saudi,169635
+2025,1,Information and Communication,Saudi,456217
+2025,1,Financial and Insurance,Saudi,215313
+2025,1,Professional and Technical Services,Saudi,267945
+2025,1,Other Services,Saudi,316069
+2025,1,Wholesale and Retail Trade,Non-Saudi,800844
+2025,1,Construction,Non-Saudi,767544
+2025,1,Manufacturing,Non-Saudi,593259
+2025,1,Education,Non-Saudi,1180077
+2025,1,Health and Social Work,Non-Saudi,431684
+2025,1,Public Administration,Non-Saudi,1301523
+2025,1,Accommodation and Food Services,Non-Saudi,94381
+2025,1,Transport and Storage,Non-Saudi,1110755
+2025,1,Information and Communication,Non-Saudi,1016455
+2025,1,Financial and Insurance,Non-Saudi,546650
+2025,1,Professional and Technical Services,Non-Saudi,782597
+2025,1,Other Services,Non-Saudi,1014093
+2025,2,Wholesale and Retail Trade,Saudi,394024
+2025,2,Construction,Saudi,282076
+2025,2,Manufacturing,Saudi,204385
+2025,2,Education,Saudi,394246
+2025,2,Health and Social Work,Saudi,394441
+2025,2,Public Administration,Saudi,36857
+2025,2,Accommodation and Food Services,Saudi,482640
+2025,2,Transport and Storage,Saudi,163532
+2025,2,Information and Communication,Saudi,460757
+2025,2,Financial and Insurance,Saudi,217790
+2025,2,Professional and Technical Services,Saudi,274448
+2025,2,Other Services,Saudi,316624
+2025,2,Wholesale and Retail Trade,Non-Saudi,823901
+2025,2,Construction,Non-Saudi,757439
+2025,2,Manufacturing,Non-Saudi,575122
+2025,2,Education,Non-Saudi,1227407
+2025,2,Health and Social Work,Non-Saudi,439125
+2025,2,Public Administration,Non-Saudi,1233139
+2025,2,Accommodation and Food Services,Non-Saudi,96324
+2025,2,Transport and Storage,Non-Saudi,1148049
+2025,2,Information and Communication,Non-Saudi,1047159
+2025,2,Financial and Insurance,Non-Saudi,554398
+2025,2,Professional and Technical Services,Non-Saudi,730041
+2025,2,Other Services,Non-Saudi,1022186
+2025,3,Wholesale and Retail Trade,Saudi,386451
+2025,3,Construction,Saudi,283147
+2025,3,Manufacturing,Saudi,199786
+2025,3,Education,Saudi,386158
+2025,3,Health and Social Work,Saudi,417877
+2025,3,Public Administration,Saudi,36448
+2025,3,Accommodation and Food Services,Saudi,466662
+2025,3,Transport and Storage,Saudi,167707
+2025,3,Information and Communication,Saudi,483060
+2025,3,Financial and Insurance,Saudi,214492
+2025,3,Professional and Technical Services,Saudi,280814
+2025,3,Other Services,Saudi,312722
+2025,3,Wholesale and Retail Trade,Non-Saudi,803342
+2025,3,Construction,Non-Saudi,794143
+2025,3,Manufacturing,Non-Saudi,555662
+2025,3,Education,Non-Saudi,1211103
+2025,3,Health and Social Work,Non-Saudi,455444
+2025,3,Public Administration,Non-Saudi,1328472
+2025,3,Accommodation and Food Services,Non-Saudi,94011
+2025,3,Transport and Storage,Non-Saudi,1073498
+2025,3,Information and Communication,Non-Saudi,979880
+2025,3,Financial and Insurance,Non-Saudi,559782
+2025,3,Professional and Technical Services,Non-Saudi,734212
+2025,3,Other Services,Non-Saudi,1079190
+2025,4,Wholesale and Retail Trade,Saudi,375349
+2025,4,Construction,Saudi,269247
+2025,4,Manufacturing,Saudi,217643
+2025,4,Education,Saudi,387883
+2025,4,Health and Social Work,Saudi,439486
+2025,4,Public Administration,Saudi,33875
+2025,4,Accommodation and Food Services,Saudi,500363
+2025,4,Transport and Storage,Saudi,162571
+2025,4,Information and Communication,Saudi,459521
+2025,4,Financial and Insurance,Saudi,200574
+2025,4,Professional and Technical Services,Saudi,289630
+2025,4,Other Services,Saudi,312739
+2025,4,Wholesale and Retail Trade,Non-Saudi,834710
+2025,4,Construction,Non-Saudi,744521
+2025,4,Manufacturing,Non-Saudi,576808
+2025,4,Education,Non-Saudi,1188279
+2025,4,Health and Social Work,Non-Saudi,454578
+2025,4,Public Administration,Non-Saudi,1330458
+2025,4,Accommodation and Food Services,Non-Saudi,90315
+2025,4,Transport and Storage,Non-Saudi,1093148
+2025,4,Information and Communication,Non-Saudi,1002016
+2025,4,Financial and Insurance,Non-Saudi,552156
+2025,4,Professional and Technical Services,Non-Saudi,784268
+2025,4,Other Services,Non-Saudi,1031953

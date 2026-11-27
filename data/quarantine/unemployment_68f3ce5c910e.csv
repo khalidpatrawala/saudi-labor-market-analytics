@@ -1,0 +1,6 @@
+year,quarter,region,nationality,gender,labor_force,unemployed,reasons
+2019,1,Riyadh,Saudi,Male,837742,838242,unemployed_le_labor_force;no_duplicate_keys;
+2019,1,Makkah,Saudi,Male,-10,44790,non_negative_counts;unemployed_le_labor_force;no_duplicate_keys;
+2019,1,Eastern Province,Martian,Male,439532,38081,valid_nationality;
+2019,7,Madinah,Saudi,Male,177427,15211,valid_quarter;
+2019,1,Al-Jouf,Saudi,Male,58690,5130,no_duplicate_keys;

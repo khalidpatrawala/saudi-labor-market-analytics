@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+
+[api]
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+[dashboard]
+streamlit>=1.33
+
+[postgres]
+psycopg2-binary>=2.9
